@@ -10,6 +10,8 @@ import "@/styles/notion.css";
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
+const tabTitle = "RANXIN ZHOU | Product Designer | Interaction Designer";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -23,8 +25,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: siteConfig.name,
-    template: `%s · ${siteConfig.name}`,
+    default: tabTitle,
+    // Keep the same browser title on project pages as on the homepage.
+    template: tabTitle,
   },
   description: siteConfig.description,
 };
