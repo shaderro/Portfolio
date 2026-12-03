@@ -413,7 +413,7 @@ export function AiAgentCaseStudyEn() {
                         {row.dimension}
                       </td>
                       <td className="p-4 font-semibold text-[#1a1a1a]">
-                        {row.warn ? (
+                        {"warn" in row && row.warn ? (
                           <span>
                             <span aria-hidden>⚠️ </span>
                             {row.approach}
