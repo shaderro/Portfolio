@@ -130,7 +130,9 @@ export const projectTree: ProjectNode[] = [
         coverImage: "/images/lab/ai-agent-simulator.svg",
         coverAlt: "AI Agent business simulator",
         pageId: "3933e8e3610f807b80a5c52670bf92fb",
-        pageIdEn: "3b33e8e3610f8062a5deed18bd40f73e",
+        // English case study is a coded page from Figma; Chinese still uses Notion.
+        pageIdEn: "",
+        standalone: true,
       },
       {
         slug: "3d-visual-experiments",

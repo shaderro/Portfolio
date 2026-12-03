@@ -33,7 +33,7 @@ function FlowArrow() {
   return (
     <div className="flex h-8 w-10 shrink-0 items-center justify-center">
       <div className="relative shrink-0" style={{ width: w, height: h }}>
-        <img
+        <img data-case-image-state="pending"
           src={src}
           alt=""
           width={w}
@@ -96,7 +96,7 @@ function LayerBullet({ children }: { children: ReactNode }) {
   return (
     <div className="flex w-full items-start gap-3">
       <div className="relative shrink-0" style={{ width: w, height: h }}>
-        <img
+        <img data-case-image-state="pending"
           src={src}
           alt=""
           width={w}

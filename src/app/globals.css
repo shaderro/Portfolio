@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+/* Reserve a visible image stage until the browser knows intrinsic dimensions. */
+main img[data-case-image-state="pending"],
+main img[data-case-image-state="error"] {
+  background: linear-gradient(110deg, #f0f1f3 20%, #fafafa 45%, #f0f1f3 70%);
+  background-size: 200% 100%;
+  color: #737373;
+}
+main img[data-case-image-state="pending"]:not([width]):not([height]):not(.absolute),
+main img[data-case-image-state="error"]:not([width]):not([height]):not(.absolute) {
+  min-height: clamp(180px, 28vw, 420px);
+  min-width: min(100%, 240px);
+}
+
 @theme {
   --color-accent: #171717;
   --color-accent-foreground: #ffffff;

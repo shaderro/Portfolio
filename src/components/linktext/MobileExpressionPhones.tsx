@@ -24,7 +24,7 @@ const ICONS = {
 
 function Glyph({ src, size }: { src: string; size: number }) {
   return (
-    <img
+    <img data-case-image-state="pending"
       src={src}
       alt=""
       width={size}
@@ -56,7 +56,7 @@ function ScaledPhone({
   }, [width]);
 
   return (
-    <div ref={ref} className="w-full shrink-0" style={{ maxWidth: width }}>
+    <div ref={ref} data-mobile-prototype className="w-full shrink-0" style={{ maxWidth: width }}>
       <div className="relative" style={{ height: STAGE_H * scale }}>
         <div
           className="relative origin-top-left"

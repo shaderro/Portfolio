@@ -25,7 +25,7 @@ const ASSETS = {
 
 function Glyph({ src, size }: { src: string; size: number }) {
   return (
-    <img
+    <img data-case-image-state="pending"
       src={src}
       alt=""
       width={size}
@@ -46,7 +46,7 @@ function FlowNode({ children }: { children: string }) {
 
 function FlowArrow() {
   return (
-    <img
+    <img data-case-image-state="pending"
       src={ASSETS.arrow}
       alt=""
       width={16}
@@ -163,7 +163,7 @@ export function MobileContextualReadingPage() {
         </h2>
 
         <div className="flex w-full justify-center py-[76px]">
-          <img
+          <img data-case-image-state="pending"
             src={ASSETS.hero.src}
             alt="Desktop reading with a separate Assistant panel, compared with the focused mobile reading screen"
             width={ASSETS.hero.w}
@@ -381,7 +381,7 @@ export function MobileContextualReadingPage() {
                       [What does it mean here?]
                     </p>
                     <div className="flex items-center gap-2.5">
-                      <img
+                      <img data-case-image-state="pending"
                         src={ASSETS.spinner}
                         alt=""
                         width={26}

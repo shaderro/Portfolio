@@ -146,7 +146,7 @@ const GRAMMAR_CARDS = VOCAB_CARDS.map((card, index) => ({
 
 function Glyph({ src, size }: { src: string; size: number }) {
   return (
-    <img
+    <img data-case-image-state="pending"
       src={src}
       alt=""
       width={size}
@@ -172,7 +172,7 @@ function ScaledPhone({ children }: { children: ReactNode }) {
   }, []);
 
   return (
-    <div ref={ref} className="w-full max-w-[400px]">
+    <div ref={ref} data-mobile-prototype className="w-full max-w-[400px]">
       <div className="relative" style={{ height: STAGE_H * scale }}>
         <div
           className="relative origin-top-left"

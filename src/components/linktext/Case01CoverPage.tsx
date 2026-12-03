@@ -42,7 +42,7 @@ function CroppedShot({
   return (
     <div className="relative aspect-[760/385] w-full min-h-0 min-w-0 overflow-hidden">
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <img
+        <img data-case-image-state="pending"
           src={src}
           alt={alt}
           width={width}
@@ -120,7 +120,7 @@ export function Case01CoverPage() {
             LinkText — Interactive Reading for Language Learning
           </p>
           <div className="w-full min-w-0">
-            <img
+            <img data-case-image-state="pending"
               src={ASSETS.hero.src}
               alt="LinkText product screens after redesign, overlapping on a light background"
               width={ASSETS.hero.w}

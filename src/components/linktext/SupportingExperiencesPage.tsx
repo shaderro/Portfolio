@@ -119,7 +119,7 @@ function ProductShot({ name }: { name: keyof typeof ASSETS | "profile" }) {
   const { src, w, h, alt } = ASSETS[name];
   return (
     <div className="relative aspect-[588/368] w-full overflow-hidden border border-[#e5e5e5] bg-[var(--lt-neutral-50)]">
-      <img
+      <img data-case-image-state="pending"
         src={src}
         alt={alt}
         width={w}

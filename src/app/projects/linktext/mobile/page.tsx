@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 
 export default function LinktextMobileCaseRoute() {
   return (
-    <div className={`${inter.variable} ${inter.className}`}>
+    <div className={`${inter.variable} ${inter.className} linktext-case-study linktext-mobile-case`}>
       <MobileCaseOpeningPage />
       <MobileContextualReadingPage />
       <MobileSimplifiedNavigationPage />

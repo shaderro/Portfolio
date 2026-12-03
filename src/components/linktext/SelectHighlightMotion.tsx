@@ -75,7 +75,7 @@ export function SelectHighlightMotion() {
       <div className="flex w-[680px] flex-col items-start px-10 pt-7 pb-16">
         <div className="flex w-full items-center justify-between">
           <div className="flex items-center gap-[5px] px-1.5 py-1">
-            <img
+            <img data-case-image-state="pending"
               src="/images/linktext/motion/icon-back.svg"
               alt=""
               width={14}

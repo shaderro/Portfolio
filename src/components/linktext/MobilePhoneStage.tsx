@@ -59,7 +59,7 @@ export function MobilePhoneStage() {
   }, []);
 
   return (
-    <div ref={ref} className="w-full">
+    <div ref={ref} data-mobile-prototype className="w-full">
       <div
         className="relative overflow-hidden"
         style={{ height: STAGE_H * scale }}
@@ -99,7 +99,7 @@ export function MobilePhoneStage() {
                 className="absolute inset-0 overflow-hidden"
                 style={{ borderRadius: RADIUS }}
               >
-                <img
+                <img data-case-image-state="pending"
                   src={screen.src}
                   alt={screen.alt}
                   width={400}

@@ -1,4 +1,55 @@
 /* LinkText design tokens — scoped so they do not override portfolio theme. */
+.linktext-mobile-case [data-mobile-prototype] {
+  transform: scale(0.75);
+  transform-origin: center;
+}
+/* Reading rhythm applies to case-study prose, never to product mockups. */
+.linktext-case-study {
+  --case-page-gutter: clamp(36px, 12vw, 192px);
+  --case-section-space: clamp(64px, 7vw, 112px);
+  --case-content-space: clamp(32px, 4vw, 56px);
+}
+.linktext-case-study { display: flex; flex-direction: column; gap: clamp(64px, 8vw, 112px); padding-bottom: 96px; }
+.linktext-case-study > .linktext + .linktext { margin-top: 0; }
+.linktext-case-study .linktext > header.mx-auto,
+.linktext-case-study .linktext > div.mx-auto,
+.linktext-case-study .linktext > section > div.mx-auto {
+  max-width: calc(1120px + 2 * var(--case-page-gutter));
+  padding-inline: var(--case-page-gutter);
+}
+.linktext-case-study .linktext > header.mx-auto {
+  padding-top: var(--case-section-space);
+  padding-bottom: 48px;
+  row-gap: 36px;
+}
+.linktext-case-study .linktext > div.mx-auto.flex-col {
+  row-gap: var(--case-content-space);
+  padding-bottom: var(--case-section-space);
+}
+.linktext-case-study .linktext > section > div.mx-auto {
+  padding-block: var(--case-section-space);
+  row-gap: 40px;
+}
+.linktext-case-study .linktext > div.mx-auto > header {
+  row-gap: 28px;
+}
+.linktext-case-study .linktext > header > p,
+.linktext-case-study .linktext > div.mx-auto > header > p,
+.linktext-case-study .linktext > section > div.mx-auto > p {
+  max-width: 76ch;
+  line-height: 1.8;
+}
+.linktext-case-study .linktext > div.mx-auto > section {
+  row-gap: 40px;
+}
+.linktext-case-study .linktext > div.mx-auto > .flex-col { row-gap: 32px; }
+.linktext-case-study .linktext > div.mx-auto > header + * { margin-top: 24px; }
+.linktext-case-study .linktext > section > div.mx-auto > .flex-col { row-gap: 32px; }
+@media (max-width: 640px) {
+  .linktext-case-study { gap: 48px; padding-bottom: 64px; }
+  .linktext-case-study .linktext > header.mx-auto { padding-bottom: 32px; }
+}
+
 .linktext {
   --lt-brand-50: #eaf9f6;
   --lt-brand-100: #c2efe7;

@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 
 export default function LinktextDesignSystemRoute() {
   return (
-    <div className={`${inter.variable} ${inter.className}`}>
+    <div className={`${inter.variable} ${inter.className} linktext-case-study`}>
       <Case01CoverPage />
       <InformationArchitecturePage />
       <DesignSystemPage />

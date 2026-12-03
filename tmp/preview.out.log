@@ -1,0 +1,3782 @@
+
+> portfolio-site@0.1.0 dev:fast
+> next dev --hostname 127.0.0.1 --port 3000
+
+   ▲ Next.js 15.5.20
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 12.5s
+ ○ Compiling /projects/xreal/gesture-interaction/quick-menu ...
+ ✓ Compiled /projects/xreal/gesture-interaction/quick-menu in 3.9s (1457 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 5170ms
+ ✓ Compiled in 1151ms (664 modules)
+ ✓ Compiled in 377ms (664 modules)
+ ✓ Compiled in 284ms (664 modules)
+ ✓ Compiled in 259ms (664 modules)
+ ✓ Compiled in 235ms (664 modules)
+ ✓ Compiled in 241ms (664 modules)
+ ✓ Compiled in 249ms (664 modules)
+ ✓ Compiled in 258ms (664 modules)
+ ✓ Compiled in 245ms (664 modules)
+ ✓ Compiled in 234ms (664 modules)
+ ✓ Compiled in 242ms (664 modules)
+ ✓ Compiled in 260ms (664 modules)
+ ✓ Compiled in 240ms (664 modules)
+ ✓ Compiled in 243ms (664 modules)
+ ✓ Compiled in 241ms (664 modules)
+ ✓ Compiled in 252ms (664 modules)
+ ✓ Compiled in 241ms (664 modules)
+ ✓ Compiled in 257ms (664 modules)
+ ✓ Compiled in 240ms (664 modules)
+ ✓ Compiled in 250ms (664 modules)
+ ✓ Compiled in 248ms (664 modules)
+ ✓ Compiled in 239ms (664 modules)
+ ✓ Compiled in 249ms (664 modules)
+ ✓ Compiled in 231ms (664 modules)
+ ✓ Compiled in 227ms (664 modules)
+ ✓ Compiled in 236ms (664 modules)
+ ✓ Compiled in 247ms (664 modules)
+ ✓ Compiled in 239ms (664 modules)
+ ✓ Compiled in 251ms (664 modules)
+ ✓ Compiled in 234ms (664 modules)
+ ✓ Compiled in 252ms (664 modules)
+ ✓ Compiled in 251ms (664 modules)
+ ✓ Compiled in 236ms (664 modules)
+ ✓ Compiled in 254ms (664 modules)
+ ✓ Compiled in 258ms (664 modules)
+ ✓ Compiled in 251ms (664 modules)
+ ✓ Compiled in 252ms (664 modules)
+ ✓ Compiled in 244ms (664 modules)
+ ✓ Compiled in 249ms (664 modules)
+ ✓ Compiled in 304ms (664 modules)
+ ✓ Compiled in 272ms (664 modules)
+ ✓ Compiled in 220ms (664 modules)
+ ✓ Compiled in 237ms (664 modules)
+ ✓ Compiled in 240ms (664 modules)
+ ✓ Compiled in 259ms (664 modules)
+ ✓ Compiled in 248ms (664 modules)
+ ✓ Compiled in 239ms (664 modules)
+ ✓ Compiled in 238ms (664 modules)
+ ✓ Compiled in 245ms (664 modules)
+ ✓ Compiled in 264ms (664 modules)
+ ✓ Compiled in 245ms (664 modules)
+ ✓ Compiled in 242ms (664 modules)
+ ✓ Compiled in 242ms (664 modules)
+ ✓ Compiled in 243ms (664 modules)
+ ✓ Compiled in 257ms (664 modules)
+ ✓ Compiled in 249ms (664 modules)
+ ✓ Compiled in 230ms (664 modules)
+ ✓ Compiled in 245ms (664 modules)
+ ✓ Compiled in 249ms (664 modules)
+ ✓ Compiled in 260ms (664 modules)
+ ✓ Compiled in 251ms (664 modules)
+ ✓ Compiled in 246ms (664 modules)
+ ✓ Compiled in 254ms (664 modules)
+ ✓ Compiled in 268ms (664 modules)
+ ✓ Compiled in 248ms (664 modules)
+ ✓ Compiled in 257ms (664 modules)
+ ✓ Compiled in 250ms (664 modules)
+ ✓ Compiled in 265ms (664 modules)
+ ✓ Compiled in 247ms (664 modules)
+ ✓ Compiled in 254ms (664 modules)
+ ✓ Compiled in 249ms (664 modules)
+ ✓ Compiled in 256ms (664 modules)
+ ✓ Compiled in 257ms (664 modules)
+ ✓ Compiled in 250ms (664 modules)
+ ✓ Compiled in 252ms (664 modules)
+ ✓ Compiled in 310ms (664 modules)
+ ✓ Compiled in 259ms (664 modules)
+ ✓ Compiled in 289ms (664 modules)
+ ✓ Compiled in 245ms (664 modules)
+ ✓ Compiled in 266ms (664 modules)
+ ✓ Compiled in 249ms (664 modules)
+ ✓ Compiled in 254ms (664 modules)
+ ✓ Compiled in 261ms (664 modules)
+ ✓ Compiled in 253ms (664 modules)
+ ✓ Compiled in 268ms (664 modules)
+ ✓ Compiled in 259ms (664 modules)
+ ✓ Compiled in 252ms (664 modules)
+ ✓ Compiled in 270ms (664 modules)
+ ✓ Compiled in 349ms (664 modules)
+ ✓ Compiled in 282ms (664 modules)
+ ✓ Compiled in 244ms (664 modules)
+ ✓ Compiled in 270ms (664 modules)
+ ✓ Compiled in 245ms (664 modules)
+ ✓ Compiled in 263ms (664 modules)
+ ✓ Compiled in 264ms (664 modules)
+ ✓ Compiled in 246ms (664 modules)
+ ✓ Compiled in 240ms (664 modules)
+ ✓ Compiled in 243ms (664 modules)
+ ✓ Compiled in 252ms (664 modules)
+ ✓ Compiled in 261ms (664 modules)
+ ✓ Compiled in 252ms (664 modules)
+ ✓ Compiled in 237ms (664 modules)
+ ✓ Compiled in 254ms (664 modules)
+ ✓ Compiled in 263ms (664 modules)
+ ✓ Compiled in 215ms (664 modules)
+ ✓ Compiled in 467ms (664 modules)
+ ✓ Compiled in 255ms (664 modules)
+ ✓ Compiled in 256ms (664 modules)
+ ✓ Compiled in 273ms (664 modules)
+ ✓ Compiled in 226ms (664 modules)
+ ✓ Compiled in 234ms (664 modules)
+ ✓ Compiled in 364ms (664 modules)
+ ✓ Compiled in 276ms (664 modules)
+ ✓ Compiled in 240ms (664 modules)
+ ✓ Compiled in 251ms (664 modules)
+ ✓ Compiled in 232ms (664 modules)
+ ✓ Compiled in 245ms (664 modules)
+ ✓ Compiled in 337ms (664 modules)
+ ✓ Compiled in 260ms (664 modules)
+ ✓ Compiled in 256ms (664 modules)
+ ✓ Compiled in 239ms (664 modules)
+ ✓ Compiled in 237ms (664 modules)
+ ✓ Compiled in 339ms (664 modules)
+ ✓ Compiled in 276ms (664 modules)
+ ✓ Compiled in 250ms (664 modules)
+ ✓ Compiled in 224ms (664 modules)
+ ✓ Compiled in 217ms (664 modules)
+ ✓ Compiled in 354ms (664 modules)
+ ✓ Compiled in 245ms (664 modules)
+ ✓ Compiled in 250ms (664 modules)
+ ✓ Compiled in 243ms (664 modules)
+ ✓ Compiled in 359ms (664 modules)
+ ✓ Compiled in 274ms (664 modules)
+ ✓ Compiled in 250ms (664 modules)
+ ✓ Compiled in 250ms (664 modules)
+ ✓ Compiled in 356ms (664 modules)
+ ✓ Compiled in 250ms (664 modules)
+ ✓ Compiled in 247ms (664 modules)
+ ✓ Compiled in 236ms (664 modules)
+ ✓ Compiled in 354ms (664 modules)
+ ✓ Compiled in 264ms (664 modules)
+ ✓ Compiled in 253ms (664 modules)
+ ✓ Compiled in 346ms (664 modules)
+ ✓ Compiled in 270ms (664 modules)
+ ✓ Compiled in 239ms (664 modules)
+ ✓ Compiled in 365ms (664 modules)
+ ✓ Compiled in 269ms (664 modules)
+ ✓ Compiled in 225ms (664 modules)
+ ✓ Compiled in 338ms (664 modules)
+ ✓ Compiled in 269ms (664 modules)
+ ✓ Compiled in 338ms (664 modules)
+ ✓ Compiled in 261ms (664 modules)
+ ✓ Compiled in 351ms (664 modules)
+ ✓ Compiled in 277ms (664 modules)
+ ✓ Compiled in 348ms (664 modules)
+ ✓ Compiled in 280ms (664 modules)
+ ✓ Compiled in 329ms (664 modules)
+ ✓ Compiled in 256ms (664 modules)
+ ✓ Compiled in 332ms (664 modules)
+ ✓ Compiled in 262ms (664 modules)
+ ✓ Compiled in 348ms (664 modules)
+ ✓ Compiled in 284ms (664 modules)
+ ✓ Compiled in 328ms (664 modules)
+ ✓ Compiled in 244ms (664 modules)
+ ✓ Compiled in 347ms (664 modules)
+ ✓ Compiled in 337ms (664 modules)
+ ✓ Compiled in 334ms (664 modules)
+ ✓ Compiled in 322ms (664 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 260ms
+ ✓ Compiled in 338ms (664 modules)
+ ✓ Compiled in 315ms (664 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1106ms (1804 modules)
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 500 in 2348ms
+ ✓ Compiled in 696ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 603ms
+ ✓ Compiled in 419ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 311ms
+ ✓ Compiled in 294ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 289ms
+ ✓ Compiled in 310ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 555ms
+ ✓ Compiled in 319ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 553ms
+ ✓ Compiled in 332ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 336ms
+ ✓ Compiled in 301ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 293ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 61ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 50ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 647ms
+ ✓ Compiled in 756ms (817 modules)
+ ✓ Compiled in 360ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 509ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 73ms
+ ✓ Compiled in 303ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 67ms
+ ✓ Compiled in 257ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ ✓ Compiled in 258ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 68ms
+ ✓ Compiled in 400ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 69ms
+ ✓ Compiled in 258ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 243ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 260ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 236ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 363ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 249ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 223ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 230ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 373ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 254ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 237ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 47ms
+ ✓ Compiled in 226ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 353ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 252ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 241ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 252ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 55ms
+ ✓ Compiled in 371ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 250ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 258ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 370ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 240ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ ✓ Compiled in 349ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 55ms
+ ✓ Compiled in 257ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 353ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 265ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 354ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 242ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 335ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 338ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 390ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 244ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 360ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 50ms
+ ✓ Compiled in 250ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 350ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 285ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 349ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 254ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 351ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 254ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 366ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 248ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 48ms
+ ✓ Compiled in 382ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 55ms
+ ✓ Compiled in 274ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 342ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 243ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 353ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 340ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 345ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 369ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 348ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 367ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 364ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 55ms
+ ✓ Compiled in 371ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ ✓ Compiled in 356ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ ✓ Compiled in 369ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 365ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 352ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ ✓ Compiled in 323ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 55ms
+ ✓ Compiled in 355ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 341ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 344ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 380ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 55ms
+ ✓ Compiled in 357ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 49ms
+ ✓ Compiled in 335ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 389ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 369ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 352ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ ✓ Compiled in 350ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 50ms
+ ✓ Compiled in 368ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 335ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ ✓ Compiled in 355ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 349ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 362ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 55ms
+ ✓ Compiled in 361ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 49ms
+ ✓ Compiled in 360ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 351ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 342ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 356ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 340ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 370ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 357ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 49ms
+ ✓ Compiled in 352ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 319ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ ✓ Compiled in 330ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 68ms
+ ✓ Compiled in 416ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 364ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 240ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 47ms
+ ✓ Compiled in 216ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 44ms
+ ✓ Compiled in 345ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 247ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 48ms
+ ✓ Compiled in 330ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 72ms
+ ✓ Compiled in 266ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 319ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 236ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 48ms
+ ✓ Compiled in 307ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 50ms
+ ✓ Compiled in 246ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 330ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 244ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 340ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 239ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 45ms
+ ✓ Compiled in 310ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 67ms
+ ✓ Compiled in 241ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 48ms
+ ✓ Compiled in 333ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 71ms
+ ✓ Compiled in 235ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 327ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 68ms
+ ✓ Compiled in 241ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 339ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ ✓ Compiled in 344ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 69ms
+ ✓ Compiled in 332ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 68ms
+ ✓ Compiled in 326ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 325ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 68ms
+ ✓ Compiled in 328ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 332ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ ✓ Compiled in 336ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 346ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ ✓ Compiled in 340ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 349ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ ✓ Compiled in 325ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ ✓ Compiled in 341ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 69ms
+ ✓ Compiled in 349ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 350ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 350ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 73ms
+ ✓ Compiled in 329ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 75ms
+ ✓ Compiled in 319ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 72ms
+ ✓ Compiled in 329ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 71ms
+ ✓ Compiled in 331ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 327ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 71ms
+ ✓ Compiled in 326ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 338ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 70ms
+ ✓ Compiled in 354ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 71ms
+ ✓ Compiled in 362ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 72ms
+ ✓ Compiled in 350ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 71ms
+ ✓ Compiled in 344ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 69ms
+ ✓ Compiled in 347ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 73ms
+ ✓ Compiled in 321ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ ✓ Compiled in 351ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 70ms
+ ✓ Compiled in 342ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 67ms
+ ✓ Compiled in 369ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 67ms
+ ✓ Compiled in 344ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 73ms
+ ✓ Compiled in 354ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ ✓ Compiled in 337ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 70ms
+ ✓ Compiled in 326ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ ✓ Compiled in 346ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 71ms
+ ✓ Compiled in 351ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 388ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 74ms
+ ✓ Compiled in 366ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 73ms
+ ✓ Compiled in 351ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 68ms
+ ✓ Compiled in 347ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 322ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 77ms
+ ✓ Compiled in 343ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 77ms
+ ✓ Compiled in 354ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 343ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 357ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 364ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 75ms
+ ✓ Compiled in 355ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 341ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 351ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 353ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 363ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 71ms
+ ✓ Compiled in 355ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 370ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 72ms
+ ✓ Compiled in 352ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 73ms
+ ✓ Compiled in 368ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 363ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 73ms
+ ✓ Compiled in 361ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 73ms
+ ✓ Compiled in 345ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 74ms
+ ✓ Compiled in 363ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 77ms
+ ✓ Compiled in 369ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 371ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 395ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 381ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 374ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 346ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 371ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 348ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 353ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 75ms
+ ✓ Compiled in 374ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 75ms
+ ✓ Compiled in 372ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 355ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 376ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 92ms
+ ✓ Compiled in 356ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 74ms
+ ✓ Compiled in 362ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 360ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 88ms
+ ✓ Compiled in 381ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 71ms
+ ✓ Compiled in 346ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 72ms
+ ✓ Compiled in 357ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 352ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 341ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 367ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 374ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 356ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 382ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 361ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 375ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 360ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 345ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 358ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 357ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 362ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 387ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 79ms
+ ✓ Compiled in 345ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 77ms
+ ✓ Compiled in 394ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 365ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 372ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 69ms
+ ✓ Compiled in 372ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 383ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 354ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 347ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 357ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 356ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 77ms
+ ✓ Compiled in 365ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 403ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 401ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 294ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 46ms
+ ✓ Compiled in 337ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 243ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 48ms
+ ✓ Compiled in 218ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 43ms
+ ✓ Compiled in 339ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 262ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 50ms
+ ✓ Compiled in 340ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 231ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 49ms
+ ✓ Compiled in 354ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 249ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 49ms
+ ✓ Compiled in 348ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 240ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 49ms
+ ✓ Compiled in 350ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 244ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 45ms
+ ✓ Compiled in 316ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 235ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 43ms
+ ✓ Compiled in 342ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 243ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 45ms
+ ✓ Compiled in 341ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 243ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 43ms
+ ✓ Compiled in 326ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 236ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 47ms
+ ✓ Compiled in 334ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 336ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ ✓ Compiled in 343ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 77ms
+ ✓ Compiled in 326ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 352ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 363ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 373ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 376ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 365ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 368ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 79ms
+ ✓ Compiled in 379ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 369ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 378ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 374ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 358ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 365ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 366ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 375ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 379ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 376ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 367ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 369ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 358ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 79ms
+ ✓ Compiled in 372ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 357ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 374ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 370ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 364ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 350ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 355ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 361ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 365ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 360ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 369ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 363ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 377ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 361ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 374ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 92ms
+ ✓ Compiled in 360ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 365ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 361ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 376ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 361ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 372ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 381ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 373ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 377ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 363ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 363ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 370ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 364ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 381ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 384ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 400ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 377ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 389ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 382ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 397ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 380ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 393ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 387ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 391ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 379ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 370ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 92ms
+ ✓ Compiled in 357ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 366ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 361ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 382ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 379ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ ✓ Compiled in 385ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 384ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 392ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 393ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 88ms
+ ✓ Compiled in 385ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 367ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 395ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 402ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 266ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 46ms
+ ✓ Compiled in 219ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 47ms
+ ✓ Compiled in 352ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 250ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ ✓ Compiled in 219ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 45ms
+ ✓ Compiled in 352ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 261ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 47ms
+ ✓ Compiled in 234ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 52ms
+ ✓ Compiled in 348ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 260ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 44ms
+ ✓ Compiled in 330ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 260ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 47ms
+ ✓ Compiled in 348ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 255ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 47ms
+ ✓ Compiled in 336ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 237ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 46ms
+ ✓ Compiled in 343ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 248ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 49ms
+ ✓ Compiled in 339ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 241ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 42ms
+ ✓ Compiled in 357ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 247ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 47ms
+ ✓ Compiled in 336ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 260ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 44ms
+ ✓ Compiled in 361ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 371ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 378ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 395ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 417ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 95ms
+ ✓ Compiled in 885ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 67ms
+ ✓ Compiled in 390ms (816 modules)
+ ✓ Compiled in 311ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 336ms
+ ✓ Compiled in 321ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 341ms
+ ✓ Compiled in 291ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 307ms
+ ✓ Compiled in 273ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 282ms
+ ✓ Compiled in 294ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 304ms
+ ✓ Compiled in 272ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 269ms
+ ✓ Compiled in 277ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 276ms
+ ✓ Compiled in 274ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 274ms
+ ✓ Compiled in 247ms (816 modules)
+ ✓ Compiled in 288ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 553ms
+ ✓ Compiled in 271ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 303ms
+ ✓ Compiled in 282ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 300ms
+ ✓ Compiled in 270ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 286ms
+ ✓ Compiled in 275ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 290ms
+ ✓ Compiled in 245ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 268ms
+ ✓ Compiled in 255ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 251ms
+ ✓ Compiled in 226ms (816 modules)
+ ✓ Compiled in 252ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 482ms
+ ✓ Compiled in 248ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 277ms
+ ✓ Compiled in 246ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 271ms
+ ✓ Compiled in 264ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 254ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 283ms
+ ✓ Compiled in 256ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 271ms
+ ✓ Compiled in 237ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 254ms
+ ✓ Compiled in 248ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 261ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 277ms
+ ✓ Compiled in 256ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 246ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 261ms
+ ✓ Compiled in 246ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 264ms
+ ✓ Compiled in 245ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 265ms
+ ✓ Compiled in 252ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 251ms
+ ✓ Compiled in 230ms (816 modules)
+ ✓ Compiled in 229ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 463ms
+ ✓ Compiled in 256ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 279ms
+ ✓ Compiled in 267ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 296ms
+ ✓ Compiled in 286ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 322ms
+ ✓ Compiled in 253ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 293ms
+ ✓ Compiled in 249ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 281ms
+ ✓ Compiled in 255ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 260ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 271ms
+ ✓ Compiled in 262ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 258ms
+ ✓ Compiled in 245ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 244ms
+ ✓ Compiled in 261ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 269ms
+ ✓ Compiled in 248ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 246ms
+ ✓ Compiled in 286ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 301ms
+ ✓ Compiled in 427ms (816 modules)
+ ✓ Compiled in 268ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 707ms
+ ✓ Compiled in 267ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 300ms
+ ✓ Compiled in 262ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 296ms
+ ✓ Compiled in 254ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 272ms
+ ✓ Compiled in 244ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 257ms
+ ✓ Compiled in 258ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 279ms
+ ✓ Compiled in 263ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 276ms
+ ✓ Compiled in 239ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 249ms
+ ✓ Compiled in 237ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 251ms
+ ✓ Compiled in 254ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 271ms
+ ✓ Compiled in 262ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 253ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 274ms
+ ✓ Compiled in 242ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 242ms
+ ✓ Compiled in 238ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 238ms
+ ✓ Compiled in 222ms (816 modules)
+ ✓ Compiled in 250ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 491ms
+ ✓ Compiled in 246ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 282ms
+ ✓ Compiled in 249ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 263ms
+ ✓ Compiled in 239ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 255ms
+ ✓ Compiled in 255ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 255ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 277ms
+ ✓ Compiled in 240ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 240ms
+ ✓ Compiled in 243ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 242ms
+ ✓ Compiled in 248ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 249ms
+ ✓ Compiled in 239ms (816 modules)
+ ✓ Compiled in 244ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 490ms
+ ✓ Compiled in 251ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 283ms
+ ✓ Compiled in 263ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 259ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 274ms
+ ✓ Compiled in 270ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 258ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 275ms
+ ✓ Compiled in 255ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 263ms
+ ✓ Compiled in 242ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 243ms
+ ✓ Compiled in 275ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 274ms
+ ✓ Compiled in 246ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 241ms
+ ✓ Compiled in 224ms (816 modules)
+ ✓ Compiled in 258ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 501ms
+ ✓ Compiled in 276ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 321ms
+ ✓ Compiled in 253ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 286ms
+ ✓ Compiled in 247ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 262ms
+ ✓ Compiled in 246ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 260ms
+ ✓ Compiled in 257ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 276ms
+ ✓ Compiled in 273ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 303ms
+ ✓ Compiled in 255ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 254ms
+ ✓ Compiled in 265ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 265ms
+ ✓ Compiled in 271ms (816 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 465ms (816 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 969ms (1804 modules)
+ ✓ Compiled in 242ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 500 in 1801ms
+ ✓ Compiled in 296ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 380ms
+ ✓ Compiled in 370ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 286ms
+ ✓ Compiled in 276ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 301ms
+ ✓ Compiled in 259ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 268ms
+ ✓ Compiled in 255ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 262ms
+ ✓ Compiled in 263ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 279ms
+ ✓ Compiled in 257ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 261ms
+ ✓ Compiled in 244ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 393ms
+ ✓ Compiled in 260ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 272ms
+ ✓ Compiled in 259ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 270ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 391ms
+ ✓ Compiled in 248ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 253ms
+ ✓ Compiled in 255ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 406ms
+ ✓ Compiled in 262ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 276ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 275ms
+ ✓ Compiled in 252ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 394ms
+ ✓ Compiled in 244ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 253ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 430ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 295ms
+ ✓ Compiled in 294ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 427ms
+ ✓ Compiled in 260ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 265ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 281ms
+ ✓ Compiled in 256ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 263ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 405ms
+ ✓ Compiled in 255ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 264ms
+ ✓ Compiled in 266ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 438ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 278ms
+ ✓ Compiled in 250ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 257ms
+ ✓ Compiled in 247ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 260ms
+ ✓ Compiled in 255ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 413ms
+ ✓ Compiled in 276ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 288ms
+ ✓ Compiled in 255ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 403ms
+ ✓ Compiled in 260ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 255ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 417ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 283ms
+ ✓ Compiled in 260ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 397ms
+ ✓ Compiled in 248ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 263ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 431ms
+ ✓ Compiled in 268ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 297ms
+ ✓ Compiled in 302ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 440ms
+ ✓ Compiled in 266ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 621ms
+ ✓ Compiled in 522ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 531ms
+ ✓ Compiled in 310ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 457ms
+ ✓ Compiled in 288ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 446ms
+ ✓ Compiled in 298ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 308ms
+ ✓ Compiled in 301ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 307ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 431ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 293ms
+ ✓ Compiled in 277ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 438ms
+ ✓ Compiled in 278ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 409ms
+ ✓ Compiled in 257ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 271ms
+ ✓ Compiled in 281ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 437ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 286ms
+ ✓ Compiled in 266ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 275ms
+ ✓ Compiled in 255ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 418ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 282ms
+ ✓ Compiled in 278ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 431ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 277ms
+ ✓ Compiled in 257ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 416ms
+ ✓ Compiled in 271ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 283ms
+ ✓ Compiled in 290ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 435ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 423ms
+ ✓ Compiled in 270ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 452ms
+ ✓ Compiled in 276ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 275ms
+ ✓ Compiled in 260ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 410ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 287ms
+ ✓ Compiled in 283ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 435ms
+ ✓ Compiled in 270ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 275ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 438ms
+ ✓ Compiled in 287ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 306ms
+ ✓ Compiled in 286ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 306ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 272ms
+ ✓ Compiled in 258ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 417ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 443ms
+ ✓ Compiled in 278ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 287ms
+ ✓ Compiled in 266ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 425ms
+ ✓ Compiled in 276ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 290ms
+ ✓ Compiled in 288ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 447ms
+ ✓ Compiled in 265ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 280ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 440ms
+ ✓ Compiled in 283ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 445ms
+ ✓ Compiled in 291ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 429ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 629ms
+ ✓ Compiled in 505ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 508ms
+ ✓ Compiled in 312ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 303ms
+ ✓ Compiled in 278ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 458ms
+ ✓ Compiled in 302ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 309ms
+ ✓ Compiled in 289ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 299ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 277ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 422ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 281ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 442ms
+ ✓ Compiled in 286ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 292ms
+ ✓ Compiled in 257ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 404ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 278ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 425ms
+ ✓ Compiled in 278ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 289ms
+ ✓ Compiled in 259ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 426ms
+ ✓ Compiled in 281ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 288ms
+ ✓ Compiled in 292ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 479ms
+ ✓ Compiled in 307ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 343ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 456ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 298ms
+ ✓ Compiled in 292ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 463ms
+ ✓ Compiled in 301ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 293ms
+ ✓ Compiled in 265ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 420ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 276ms
+ ✓ Compiled in 281ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 303ms
+ ✓ Compiled in 293ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 443ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 274ms
+ ✓ Compiled in 271ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 433ms
+ ✓ Compiled in 283ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 290ms
+ ✓ Compiled in 291ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 293ms
+ ✓ Compiled in 263ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 423ms
+ ✓ Compiled in 265ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 430ms
+ ✓ Compiled in 290ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 469ms
+ ✓ Compiled in 306ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 303ms
+ ✓ Compiled in 266ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 419ms
+ ✓ Compiled in 268ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 429ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 409ms
+ ✓ Compiled in 263ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 280ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 294ms
+ ✓ Compiled in 297ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 440ms
+ ✓ Compiled in 270ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 278ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 293ms
+ ✓ Compiled in 270ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 274ms
+ ✓ Compiled in 282ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 421ms
+ ✓ Compiled in 266ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 664ms
+ ✓ Compiled in 560ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 481ms
+ ✓ Compiled in 318ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 310ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 413ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 286ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 434ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 268ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 425ms
+ ✓ Compiled in 265ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 301ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 459ms
+ ✓ Compiled in 283ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 260ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 406ms
+ ✓ Compiled in 258ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 271ms
+ ✓ Compiled in 271ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 276ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 262ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 413ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 247ms
+ ✓ Compiled in 259ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 428ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 292ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 419ms
+ ✓ Compiled in 262ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 276ms
+ ✓ Compiled in 268ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 433ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 287ms
+ ✓ Compiled in 279ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 416ms
+ ✓ Compiled in 257ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 265ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 434ms
+ ✓ Compiled in 285ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 298ms
+ ✓ Compiled in 276ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 424ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 269ms
+ ✓ Compiled in 270ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 443ms
+ ✓ Compiled in 295ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 308ms
+ ✓ Compiled in 278ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 416ms
+ ✓ Compiled in 263ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 275ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 444ms
+ ✓ Compiled in 289ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 294ms
+ ✓ Compiled in 271ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 423ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 272ms
+ ✓ Compiled in 268ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 433ms
+ ✓ Compiled in 287ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 342ms
+ ✓ Compiled in 270ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 333ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 324ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 339ms
+ ✓ Compiled in 279ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 327ms
+ ✓ Compiled in 266ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 115ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 39ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 41ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 45ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 41ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 42ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 44ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 41ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 40ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 51ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 398ms
+ ✓ Compiled in 250ms (817 modules)
+ ✓ Compiled in 268ms (817 modules)
+ ✓ Compiled in 598ms (817 modules)
+ ✓ Compiled in 285ms (817 modules)
+ ✓ Compiled in 263ms (817 modules)
+ ✓ Compiled in 251ms (817 modules)
+ ✓ Compiled in 251ms (817 modules)
+ ✓ Compiled in 258ms (817 modules)
+ ✓ Compiled in 256ms (817 modules)
+ ✓ Compiled in 246ms (817 modules)
+ ✓ Compiled in 266ms (817 modules)
+ ✓ Compiled in 265ms (817 modules)
+ ✓ Compiled in 295ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 299ms
+ ✓ Compiled in 262ms (817 modules)
+ ✓ Compiled in 259ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 538ms
+ ✓ Compiled in 281ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 291ms
+ ✓ Compiled in 296ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 297ms
+ ✓ Compiled in 241ms (817 modules)
+ ✓ Compiled in 262ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 508ms
+ ✓ Compiled in 283ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 307ms
+ ✓ Compiled in 290ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 325ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 300ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 292ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 287ms
+ ✓ Compiled in 298ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 318ms
+ ✓ Compiled in 268ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 292ms
+ ✓ Compiled in 271ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 303ms
+ ✓ Compiled in 289ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 289ms
+ ✓ Compiled in 268ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 270ms
+ ✓ Compiled in 258ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 267ms
+ ✓ Compiled in 937ms (1804 modules)
+ ✓ Compiled in 244ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 500 in 1285ms
+ ✓ Compiled in 304ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 536ms
+ ✓ Compiled in 366ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 277ms
+ ✓ Compiled in 282ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 497ms
+ ✓ Compiled in 283ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 364ms
+ ✓ Compiled in 303ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 305ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 468ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 462ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 350ms
+ ✓ Compiled in 282ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 335ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 334ms
+ ✓ Compiled in 298ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 362ms
+ ✓ Compiled in 303ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 692ms
+ ✓ Compiled in 590ms (817 modules)
+ ✓ Compiled in 314ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 347ms
+ ✓ Compiled in 327ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 417ms
+ ✓ Compiled in 294ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 319ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 310ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 306ms
+ ✓ Compiled in 285ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 302ms
+ ✓ Compiled in 306ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 327ms
+ ✓ Compiled in 268ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 268ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 281ms
+ ✓ Compiled in 252ms (817 modules)
+ ✓ Compiled in 315ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 586ms
+ ✓ Compiled in 279ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 312ms
+ ✓ Compiled in 292ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 325ms
+ ✓ Compiled in 315ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 362ms
+ ✓ Compiled in 304ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 320ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 293ms
+ ✓ Compiled in 282ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 296ms
+ ✓ Compiled in 294ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 304ms
+ ✓ Compiled in 277ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 265ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 264ms
+ ✓ Compiled in 279ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 288ms
+ ✓ Compiled in 303ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 297ms
+ ✓ Compiled in 302ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 300ms
+ ✓ Compiled in 285ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 296ms
+ ✓ Compiled in 294ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 292ms
+ ✓ Compiled in 302ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 304ms
+ ✓ Compiled in 282ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 292ms
+ ✓ Compiled in 277ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 282ms
+ ✓ Compiled in 244ms (817 modules)
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 531ms
+ ✓ Compiled in 299ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 321ms
+ ✓ Compiled in 262ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 292ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 312ms
+ ✓ Compiled in 278ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 293ms
+ ✓ Compiled in 288ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 324ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 279ms
+ ✓ Compiled in 279ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 297ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 302ms
+ ✓ Compiled in 305ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 300ms
+ ✓ Compiled in 265ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 263ms
+ ✓ Compiled in 279ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 280ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 282ms
+ ✓ Compiled in 293ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 291ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 279ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 282ms
+ ✓ Compiled in 293ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 311ms
+ ✓ Compiled in 589ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 586ms
+ ✓ Compiled in 308ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 323ms
+ ✓ Compiled in 268ms (817 modules)
+ ✓ Compiled in 325ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 604ms
+ ✓ Compiled in 332ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 367ms
+ ✓ Compiled in 309ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 344ms
+ ✓ Compiled in 293ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 332ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 299ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 290ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 287ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 290ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 281ms
+ ✓ Compiled in 256ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 256ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 269ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 295ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 311ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 264ms
+ ✓ Compiled in 278ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 276ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 281ms
+ ✓ Compiled in 292ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 289ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 273ms
+ ✓ Compiled in 263ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 263ms
+ ✓ Compiled in 285ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 287ms
+ ✓ Compiled in 282ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 280ms
+ ✓ Compiled in 238ms (817 modules)
+ ✓ Compiled in 262ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 508ms
+ ✓ Compiled in 285ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 309ms
+ ✓ Compiled in 325ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 359ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 314ms
+ ✓ Compiled in 282ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 304ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 298ms
+ ✓ Compiled in 288ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 270ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 272ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 272ms
+ ✓ Compiled in 261ms (817 modules)
+ ✓ Compiled in 277ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 543ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 302ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 282ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 289ms
+ ✓ Compiled in 290ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 265ms
+ ✓ Compiled in 252ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 259ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 271ms
+ ✓ Compiled in 254ms (817 modules)
+ ✓ Compiled in 237ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 506ms
+ ✓ Compiled in 259ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 286ms
+ ✓ Compiled in 292ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 326ms
+ ✓ Compiled in 647ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 653ms
+ ✓ Compiled in 304ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 308ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 281ms
+ ✓ Compiled in 291ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 291ms
+ ✓ Compiled in 279ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 278ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 287ms
+ ✓ Compiled in 276ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 269ms
+ ✓ Compiled in 283ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 258ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 264ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 256ms (817 modules)
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 537ms
+ ✓ Compiled in 256ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 257ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 277ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 317ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 310ms
+ ✓ Compiled in 251ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 247ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 271ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 285ms
+ ✓ Compiled in 276ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 275ms
+ ✓ Compiled in 259ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 266ms
+ ✓ Compiled in 262ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 260ms
+ ✓ Compiled in 265ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 274ms
+ ✓ Compiled in 277ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 286ms
+ ✓ Compiled in 257ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 262ms
+ ✓ Compiled in 254ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 256ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 260ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 282ms
+ ✓ Compiled in 255ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 257ms
+ ✓ Compiled in 249ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 250ms
+ ✓ Compiled in 263ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 263ms
+ ✓ Compiled in 276ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 278ms
+ ✓ Compiled in 233ms (817 modules)
+ ✓ Compiled in 258ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 496ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 307ms
+ ✓ Compiled in 273ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 303ms
+ ✓ Compiled in 289ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 311ms
+ ✓ Compiled in 258ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 277ms
+ ✓ Compiled in 260ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 288ms
+ ✓ Compiled in 275ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 298ms
+ ✓ Compiled in 316ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 342ms
+ ✓ Compiled in 286ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 319ms
+ ✓ Compiled in 266ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 298ms
+ ✓ Compiled in 281ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 296ms
+ ✓ Compiled in 295ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 316ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 272ms
+ ✓ Compiled in 282ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 583ms (817 modules)
+ ✓ Compiled in 277ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 874ms
+ ✓ Compiled in 283ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 317ms
+ ✓ Compiled in 286ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 310ms
+ ✓ Compiled in 301ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 323ms
+ ✓ Compiled in 288ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 288ms
+ ✓ Compiled in 236ms (817 modules)
+ ✓ Compiled in 266ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 509ms
+ ✓ Compiled in 278ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 298ms
+ ✓ Compiled in 269ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 299ms
+ ✓ Compiled in 259ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 281ms
+ ✓ Compiled in 288ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 310ms
+ ✓ Compiled in 280ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 313ms
+ ✓ Compiled in 274ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 309ms
+ ✓ Compiled in 261ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 284ms
+ ✓ Compiled in 284ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 305ms
+ ✓ Compiled in 288ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 287ms
+ ✓ Compiled in 267ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 269ms
+ ✓ Compiled in 272ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 275ms
+ ✓ Compiled in 296ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 294ms
+ ✓ Compiled in 289ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 289ms
+ ✓ Compiled in 262ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 261ms
+ ✓ Compiled in 292ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 291ms
+ ✓ Compiled in 289ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 290ms
+ ✓ Compiled in 306ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 305ms
+ ✓ Compiled in 463ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 459ms
+ ✓ Compiled in 225ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 222ms
+ ✓ Compiled in 212ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 223ms
+ ✓ Compiled in 188ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 189ms
+ ✓ Compiled in 201ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 199ms
+ ✓ Compiled in 219ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 220ms
+ ✓ Compiled in 205ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 204ms
+ ✓ Compiled in 195ms (817 modules)
+ ✓ Compiled in 204ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 408ms
+ ✓ Compiled in 205ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 224ms
+ ✓ Compiled in 192ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 198ms
+ ✓ Compiled in 185ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 191ms
+ ✓ Compiled in 200ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 205ms
+ ✓ Compiled in 195ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 213ms
+ ✓ Compiled in 188ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 205ms
+ ✓ Compiled in 201ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 214ms
+ ✓ Compiled in 196ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 221ms
+ ✓ Compiled in 188ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 206ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 191ms
+ ✓ Compiled in 190ms (817 modules)
+ ✓ Compiled in 189ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 236ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 204ms
+ ✓ Compiled in 197ms (817 modules)
+ ✓ Compiled in 193ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 250ms
+ ✓ Compiled in 436ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 463ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 215ms
+ ✓ Compiled in 203ms (817 modules)
+ ✓ Compiled in 211ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 270ms
+ ✓ Compiled in 208ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 236ms
+ ✓ Compiled in 198ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 211ms
+ ✓ Compiled in 203ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 209ms
+ ✓ Compiled in 205ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 202ms
+ ✓ Compiled in 199ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 200ms
+ ✓ Compiled in 171ms (817 modules)
+ ✓ Compiled in 288ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 478ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 901ms
+ ✓ Compiled in 821ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 873ms
+ ✓ Compiled in 377ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 419ms
+ ✓ Compiled in 308ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 340ms
+ ✓ Compiled in 339ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 361ms
+ ✓ Compiled in 339ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 369ms
+ ✓ Compiled in 327ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 339ms
+ ✓ Compiled in 322ms (817 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 379ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1761ms (1732 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 498ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 2351ms
+ GET / 200 in 2674ms
+ ✓ Compiled in 648ms (825 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 397ms
+ ✓ Compiled in 290ms (825 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 350ms
+ ✓ Compiled in 323ms (825 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 565ms
+ ✓ Compiled in 339ms (825 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 547ms
+ ✓ Compiled in 311ms (825 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 392ms
+ ✓ Compiled in 325ms (825 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 405ms
+ ✓ Compiled in 325ms (825 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 343ms
+ ✓ Compiled in 341ms (825 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 330ms
+ GET / 200 in 130ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 113ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 53ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 70ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ ○ Compiling /api/case-images ...
+ ✓ Compiled /api/case-images in 2.3s (1767 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 2689ms
+ GET / 200 in 435ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 156ms
+ GET /api/case-images 200 in 2888ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 103ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 72ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 76ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 67ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 104ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 550ms
+ ✓ Compiled /api/notion-image in 391ms (1779 modules)
+ ○ Compiling /projects/[...slug] ...
+ ✓ Compiled /projects/[...slug] in 2.3s (2026 modules)
+ GET /projects/xreal/spatial-anchor 200 in 3318ms
+ GET /api/notion-image?blockId=3603e8e3-610f-803f-be7f-e4859febfdef 200 in 4581ms
+ GET /api/notion-image?blockId=3603e8e3-610f-8031-9695-df3ef949d3f7 200 in 4796ms
+ ✓ Compiled in 385ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 166ms
+ GET /projects/xreal/spatial-anchor 200 in 176ms
+ ✓ Compiled in 1395ms (933 modules)
+ GET /api/notion-image?blockId=36c3e8e3-610f-80d9-8c24-cfecbb44217e 200 in 3742ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 187ms
+ GET /projects/xreal/spatial-anchor 200 in 212ms
+ GET /api/notion-image?blockId=36c3e8e3-610f-80d7-a495-d3597c09c421 200 in 5321ms
+ GET /api/notion-image?blockId=36c3e8e3-610f-80bc-bf04-dec02ead6d89 200 in 2283ms
+ GET /api/notion-image?blockId=36c3e8e3-610f-808c-ab30-cceea549f701 200 in 1193ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-80c8-a6a2-cc3946b2ff9f 200 in 6652ms
+ GET /api/notion-image?blockId=3963e8e3-610f-802e-a3f7-cb2e55252ae1 200 in 11397ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-80cd-b239-de127fdd459c 200 in 3231ms
+ GET /api/notion-image?blockId=36c3e8e3-610f-8082-9121-e6eb28d2c6a4 200 in 755ms
+ GET /api/notion-image?blockId=3793e8e3-610f-80bd-ab1d-dc66541afd57 200 in 1096ms
+ GET /api/notion-image?blockId=37b3e8e3-610f-801f-9dc8-f13507070746 200 in 1221ms
+ GET /api/notion-image?blockId=3603e8e3-610f-80e8-bc27-f03221ab4d2d 200 in 756ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-804a-90b8-dadba6539109 200 in 1408ms
+ GET /api/notion-image?blockId=36c3e8e3-610f-804c-a640-c60881d36adc 200 in 1148ms
+ GET /api/notion-image?blockId=3793e8e3-610f-8043-9eb9-c6a8b1d5f7c8 200 in 2929ms
+ GET /api/notion-image?blockId=3793e8e3-610f-8056-9b0d-f34a431b5354 200 in 1306ms
+ GET /api/notion-image?blockId=3793e8e3-610f-8048-9bb4-e745707bdc6c 200 in 1094ms
+ GET /api/notion-image?blockId=3793e8e3-610f-80e2-97b2-cf6f9ac07e99 200 in 1297ms
+ GET /api/notion-image?blockId=39a3e8e3-610f-8044-8ad3-e616ac8f0d17 200 in 1672ms
+ GET /api/notion-image?blockId=39a3e8e3-610f-80e0-8109-d1421604fb22 200 in 1346ms
+ GET /api/notion-image?blockId=39a3e8e3-610f-801c-93ae-ecb1014a266f 200 in 1547ms
+ GET /api/notion-image?blockId=39a3e8e3-610f-8047-804d-cc0a37c7634e 200 in 1560ms
+ GET /api/notion-image?blockId=39a3e8e3-610f-8061-9cee-d906375a70e9 200 in 2254ms
+ GET /api/notion-image?blockId=3743e8e3-610f-80e6-8060-c5dbad3599fb 200 in 2466ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-8022-9557-c3564970d1c1 200 in 15082ms
+ GET /api/notion-image?blockId=37b3e8e3-610f-80e1-b08e-d8c315c74c48 200 in 2006ms
+ GET /api/notion-image?blockId=3793e8e3-610f-8066-ab81-f51da444a318 200 in 1035ms
+ GET /api/notion-image?blockId=3793e8e3-610f-80bb-838e-ccbac9d54e28 200 in 1738ms
+ GET /api/notion-image?blockId=39a3e8e3-610f-808c-b98a-e36273230ad4 200 in 984ms
+ GET /api/notion-image?blockId=39a3e8e3-610f-8032-a853-d6421a7476b1 200 in 956ms
+ GET /api/notion-image?blockId=3983e8e3-610f-808e-8745-e923a4a02d0a 200 in 8092ms
+ GET /api/notion-image?blockId=37c3e8e3-610f-8094-9f84-f1a6aadf2ddb 200 in 8730ms
+ GET /api/notion-image?blockId=3803e8e3-610f-80e9-a1a9-f577b8071c28 500 in 1195ms
+ GET /api/notion-image?blockId=3983e8e3-610f-80e1-b14e-c2690257c4cd 200 in 1756ms
+ GET /api/notion-image?blockId=3983e8e3-610f-8093-af61-cfa95e5fcea6 200 in 840ms
+ GET /api/notion-image?blockId=3823e8e3-610f-806a-826e-e4b3cdd4fca3 200 in 756ms
+ GET /api/notion-image?blockId=3973e8e3-610f-80fc-a346-fe3f4b5c6edb 200 in 1035ms
+ GET /api/notion-image?blockId=3973e8e3-610f-8074-86e5-f720c12f29ab 200 in 817ms
+ GET /api/notion-image?blockId=3813e8e3-610f-80e6-965a-d0eafdc0deb3 200 in 721ms
+ GET /api/notion-image?blockId=3813e8e3-610f-80c2-b182-cf07936e00ec 200 in 1274ms
+ GET /api/notion-image?blockId=3983e8e3-610f-8018-af69-d48905198a6c 200 in 2077ms
+ GET /api/notion-image?blockId=3823e8e3-610f-808b-b1b8-c8aac8d5136b 200 in 16580ms
+ GET /api/notion-image?blockId=3923e8e3-610f-8000-a2f3-d21a402c0592 200 in 9222ms
+ GET /api/notion-image?blockId=3803e8e3-610f-8009-83a8-cdf4a987c714 200 in 29403ms
+ GET /api/notion-image?blockId=3923e8e3-610f-8060-8139-e72f0afa275b 200 in 3024ms
+ GET /api/notion-image?blockId=3923e8e3-610f-80f3-a80d-eb843ae1767b 200 in 5498ms
+ GET /api/notion-image?blockId=3923e8e3-610f-8015-8397-f16faa93ada2 200 in 1211ms
+ GET /api/notion-image?blockId=3923e8e3-610f-80e3-9040-dd2ba71b0c1e 200 in 765ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ GET /api/notion-image?blockId=3923e8e3-610f-803c-a49e-d09bd6dfc44b 200 in 2828ms
+ GET /api/notion-image?blockId=3943e8e3-610f-803a-a957-d793929b1d24 200 in 2611ms
+ GET /api/notion-image?blockId=3913e8e3-610f-8066-9fe8-cad52916adfb 200 in 1577ms
+ GET /api/notion-image?blockId=3923e8e3-610f-8098-b4f6-d7450fa07f5e 200 in 7490ms
+ GET /api/notion-image?blockId=3923e8e3-610f-805a-aa0a-def8744c704c 200 in 4053ms
+ GET /api/notion-image?blockId=3903e8e3-610f-806c-8b3a-eea635861600 200 in 1354ms
+ GET /api/notion-image?blockId=3913e8e3-610f-80f4-87c6-f885677b4493 200 in 1362ms
+ GET /api/notion-image?blockId=3913e8e3-610f-8014-bb35-f7b0f1d1a313 200 in 1027ms
+ GET /api/notion-image?blockId=3913e8e3-610f-80ff-9caa-c2bd864a3a37 200 in 2976ms
+ GET /api/notion-image?blockId=3943e8e3-610f-8067-b86c-cf927f39ac60 200 in 5430ms
+ GET /api/notion-image?blockId=3913e8e3-610f-80ee-bda6-e4901e1e80da 200 in 8542ms
+ GET /api/notion-image?blockId=3983e8e3-610f-805a-972b-f1c042e820d2 500 in 1093ms
+ GET /api/notion-image?blockId=3943e8e3-610f-809f-a6f4-c203167f4869 200 in 8330ms
+ GET /api/notion-image?blockId=3943e8e3-610f-8030-8584-ef19f654f81b 200 in 3443ms
+ GET /api/notion-image?blockId=3943e8e3-610f-807e-b5cd-d3ab4c624299 200 in 2526ms
+ GET /api/notion-image?blockId=3943e8e3-610f-80cc-8616-f01d0170fe2b 200 in 1325ms
+ GET /api/notion-image?blockId=3943e8e3-610f-8007-bcd9-f5c725213bb4 200 in 2772ms
+ GET /api/notion-image?blockId=3943e8e3-610f-804a-823f-de1ec481d8ed 200 in 872ms
+ GET /api/notion-image?blockId=3943e8e3-610f-80f6-bd7a-f049d37f9578 200 in 1490ms
+ GET /api/notion-image?blockId=3943e8e3-610f-80d0-b1bf-e2b058ba9392 200 in 1454ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-802a-aa3b-f9e5149cc4c1 200 in 741ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-804c-80e3-f393168d1af7 200 in 662ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80d2-8f44-f0fe91d3c9f1 200 in 1150ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-80c0-ab2e-d06737eb8515 200 in 1511ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-802f-bfa3-eec7edbe1de4 200 in 2836ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-8016-be38-daf868f64712 200 in 1087ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-80ef-9bb1-eef18312c6a2 200 in 3004ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-802c-b813-e38048144119 200 in 7780ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-8040-ad2d-e1684cf3e1ed 200 in 4809ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-80d2-964c-d31e5180adf3 200 in 1509ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-8065-b816-ed6065aefde7 200 in 9666ms
+ GET /api/notion-image?blockId=3b33e8e3-610f-801f-854c-d1e900fa1b74 200 in 5288ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-804b-b84e-cc55934e0fe1 200 in 3142ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-80d7-80bf-ccd30f31ceca 200 in 928ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-8041-be81-eb63f5c0c390 200 in 925ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-80e6-85cc-f7575f5ded8e 200 in 5227ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-804a-b659-fa67c6ef10af 200 in 638ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-800c-b1e8-fda63cea311a 200 in 1048ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8078-9864-c91e59e8ca02 200 in 630ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-807d-9b8f-f8eddb1ed60d 200 in 934ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8060-a774-de8e95079adb 200 in 637ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80d7-8578-eb5cf1e43c35 200 in 954ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-8004-a550-fb2f45cf23f3 200 in 3403ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-80ec-949b-df9028cf472f 200 in 2576ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8097-9cf9-ec384f33ecbc 200 in 5140ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-8018-8f5f-dd647796189f 200 in 1009ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-80e9-b2e0-d029b50df6ca 200 in 801ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-805f-938c-f2df2f801ab8 200 in 3984ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8037-9bda-f40e2aa50456 500 in 2990ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-803c-a6d2-fdfacd62ad2d 200 in 10253ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-800f-a727-c63af13072ba 200 in 4034ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8031-8268-d152cfa86e02 200 in 1261ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-8088-953a-e3fac4c9b3b8 200 in 963ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-8030-8f9a-fda7e1766d7d 200 in 2022ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8010-bf2a-cef826c98d2a 200 in 2260ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80ec-bb1a-e423d5395c26 200 in 3066ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-8061-831e-dbd5a69413e7 200 in 2668ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80d1-b435-d687acca3a9f 200 in 2214ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-803b-953d-fd41a1644d15 200 in 2599ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8020-8e97-cc514fc7ca9b 200 in 698ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-807b-b301-c329fd67efac 200 in 19276ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8045-b4f3-f794c02e698c 200 in 6011ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80b4-83e3-e31bedfd19e0 200 in 7955ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80cb-a0fb-e68910c3ddc4 200 in 8592ms
+ ✓ Compiled in 415ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 132ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 133ms
+ ✓ Compiled in 241ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 223ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 225ms
+ ✓ Compiled in 237ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ ✓ Compiled in 198ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 68ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 70ms
+ ✓ Compiled in 196ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 209ms
+ ✓ Compiled in 241ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 151ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 230ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 220ms
+ ✓ Compiled in 244ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 232ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 240ms
+ ✓ Compiled in 257ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 239ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 242ms
+ ✓ Compiled in 249ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 234ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 235ms
+ ✓ Compiled in 247ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 221ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 225ms
+ ✓ Compiled in 240ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 226ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 229ms
+ ✓ Compiled in 243ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 230ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 235ms
+ ✓ Compiled in 246ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 236ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 239ms
+ ✓ Compiled in 255ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 259ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 262ms
+ ✓ Compiled in 273ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 104ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 106ms
+ ✓ Compiled in 225ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ ✓ Compiled in 207ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 194ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ ✓ Compiled in 195ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ ✓ Compiled in 193ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 179ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ ✓ Compiled in 197ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 67ms
+ ✓ Compiled in 189ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ ✓ Compiled in 221ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 69ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 69ms
+ ✓ Compiled in 195ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ ✓ Compiled in 176ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 61ms
+ ✓ Compiled in 184ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 189ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ ✓ Compiled in 188ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 75ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 77ms
+ ✓ Compiled in 245ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ ✓ Compiled in 207ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 182ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ ✓ Compiled in 189ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ ✓ Compiled in 186ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ ✓ Compiled in 179ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ ✓ Compiled in 185ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 187ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ ✓ Compiled in 182ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 61ms
+ ✓ Compiled in 169ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 61ms
+ ✓ Compiled in 185ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ ✓ Compiled in 182ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ ✓ Compiled in 184ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 61ms
+ ✓ Compiled in 177ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 69ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 70ms
+ ✓ Compiled in 240ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ ✓ Compiled in 210ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 55ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 188ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 186ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ ✓ Compiled in 184ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 179ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 61ms
+ ✓ Compiled in 191ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ ✓ Compiled in 192ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ ✓ Compiled in 183ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 69ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 68ms
+ ✓ Compiled in 181ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 185ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 192ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ ✓ Compiled in 186ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 188ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ ✓ Compiled in 182ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ ✓ Compiled in 182ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ ✓ Compiled in 177ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 184ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ ✓ Compiled in 173ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 178ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 186ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 61ms
+ ✓ Compiled in 190ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 55ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 183ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 61ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ ✓ Compiled in 180ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ ✓ Compiled in 189ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 180ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ ✓ Compiled in 182ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 187ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 57ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 182ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ ✓ Compiled in 180ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 61ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ ✓ Compiled in 188ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 59ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ ✓ Compiled in 175ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 63ms
+ ✓ Compiled in 183ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 58ms
+ ✓ Compiled in 185ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ ✓ Compiled in 184ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 64ms
+ ✓ Compiled in 189ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 195ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 65ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 66ms
+ ✓ Compiled in 227ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 56ms
+ ✓ Compiled in 201ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 62ms
+ ✓ Compiled in 342ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 115ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 120ms
+ ✓ Compiled in 329ms (933 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 110ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 113ms
+ GET / 200 in 55ms
+ ✓ Compiled in 310ms (933 modules)
+ GET / 200 in 121ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 127ms
+ ✓ Compiled in 305ms (933 modules)
+ GET / 200 in 110ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 112ms
+ ✓ Compiled in 279ms (933 modules)
+ GET / 200 in 75ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 122ms
+ ✓ Compiled in 298ms (933 modules)
+ GET / 200 in 73ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 127ms
+ ○ Compiling /projects/linktext ...
+ ✓ Compiled /projects/xreal/gesture-interaction/input-model in 19.2s (2070 modules)
+ GET /projects/xreal/gesture-interaction/input-model 200 in 8161ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 888ms
+ GET /projects/xreal/gesture-interaction/input-model 200 in 149ms
+ GET /projects/linktext 200 in 20112ms
+ GET /projects/xreal/gesture-interaction/input-model 200 in 40ms
+ ○ Compiling /projects/linktext/design-system ...
+ ✓ Compiled /projects/linktext/design-system in 3.6s (2101 modules)
+ GET /projects/linktext/design-system 200 in 3942ms
+ ✓ Compiled in 400ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 326ms
+ GET /projects/linktext/design-system 200 in 398ms
+ ✓ Compiled in 355ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 336ms
+ GET /projects/linktext/design-system 200 in 405ms
+ ✓ Compiled in 340ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 370ms
+ GET /projects/linktext/design-system 200 in 422ms
+ ✓ Compiled in 350ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 334ms
+ GET /projects/linktext/design-system 200 in 385ms
+ ✓ Compiled in 335ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 368ms
+ GET /projects/linktext/design-system 200 in 419ms
+ ✓ Compiled in 342ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 348ms
+ GET /projects/linktext/design-system 200 in 403ms
+ ✓ Compiled in 333ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 344ms
+ GET /projects/linktext/design-system 200 in 401ms
+ ✓ Compiled in 338ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 351ms
+ GET /projects/linktext/design-system 200 in 405ms
+ ✓ Compiled in 335ms (960 modules)
+ GET / 200 in 136ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 136ms
+ ✓ Compiled in 314ms (960 modules)
+ GET / 200 in 113ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 117ms
+ ✓ Compiled in 318ms (960 modules)
+ GET / 200 in 73ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 75ms
+ ✓ Compiled in 1843ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 350ms
+ GET / 200 in 450ms
+ ✓ Compiled in 456ms (960 modules)
+ GET / 200 in 83ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 88ms
+ ✓ Compiled in 289ms (960 modules)
+ GET / 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 92ms
+ ✓ Compiled in 286ms (960 modules)
+ GET / 200 in 77ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 80ms
+ ✓ Compiled in 282ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 99ms
+ GET / 200 in 103ms
+ ✓ Compiled in 290ms (960 modules)
+ GET / 200 in 99ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 103ms
+ ✓ Compiled in 310ms (960 modules)
+ GET / 200 in 103ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 108ms
+ ✓ Compiled in 301ms (960 modules)
+ GET / 200 in 96ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 301ms (960 modules)
+ GET / 200 in 105ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 106ms
+ ✓ Compiled in 267ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 88ms
+ GET / 200 in 92ms
+ ✓ Compiled in 280ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 88ms
+ GET / 200 in 90ms
+ ✓ Compiled in 291ms (960 modules)
+ GET / 200 in 86ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 277ms (960 modules)
+ GET / 200 in 82ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 252ms (960 modules)
+ GET / 200 in 78ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 284ms (960 modules)
+ GET / 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 265ms (960 modules)
+ GET / 200 in 55ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 278ms (960 modules)
+ GET / 200 in 80ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 273ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ GET / 200 in 104ms
+ ✓ Compiled in 318ms (960 modules)
+ GET / 200 in 80ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 253ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ GET / 200 in 90ms
+ ✓ Compiled in 351ms (960 modules)
+ GET / 200 in 374ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 381ms
+ ✓ Compiled in 410ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 388ms
+ GET / 200 in 404ms
+ ✓ Compiled in 2.4s (2131 modules)
+ GET / 200 in 193ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 195ms
+ ✓ Compiled in 1608ms (960 modules)
+ GET / 200 in 105ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 106ms
+ ✓ Compiled in 386ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ GET / 200 in 87ms
+ ✓ Compiled in 306ms (960 modules)
+ GET / 200 in 95ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 99ms
+ ✓ Compiled in 295ms (960 modules)
+ GET / 200 in 86ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 275ms (960 modules)
+ GET / 200 in 81ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 288ms (960 modules)
+ GET / 200 in 96ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 286ms (960 modules)
+ GET / 200 in 88ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 285ms (960 modules)
+ GET / 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 270ms (960 modules)
+ GET / 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 95ms
+ ✓ Compiled in 274ms (960 modules)
+ GET / 200 in 88ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 92ms
+ ✓ Compiled in 277ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 304ms (960 modules)
+ GET / 200 in 107ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 112ms
+ ✓ Compiled in 261ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 274ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 284ms (960 modules)
+ GET / 200 in 83ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 270ms (960 modules)
+ GET / 200 in 92ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 95ms
+ ✓ Compiled in 277ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ GET / 200 in 94ms
+ ✓ Compiled in 268ms (960 modules)
+ GET / 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 92ms
+ ✓ Compiled in 313ms (960 modules)
+ GET / 200 in 91ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ ✓ Compiled in 278ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ GET / 200 in 88ms
+ ✓ Compiled in 263ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 78ms
+ GET / 200 in 82ms
+ ✓ Compiled in 279ms (960 modules)
+ GET / 200 in 97ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 100ms
+ ✓ Compiled in 274ms (960 modules)
+ GET / 200 in 86ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 288ms (960 modules)
+ GET / 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 293ms (960 modules)
+ GET / 200 in 115ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 116ms
+ ✓ Compiled in 329ms (960 modules)
+ GET / 200 in 88ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 276ms (960 modules)
+ GET / 200 in 52ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 286ms (960 modules)
+ GET / 200 in 101ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 105ms
+ ✓ Compiled in 307ms (960 modules)
+ GET / 200 in 86ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 92ms
+ ✓ Compiled in 283ms (960 modules)
+ GET / 200 in 76ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 82ms
+ ✓ Compiled in 268ms (960 modules)
+ GET / 200 in 89ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 274ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 105ms
+ GET / 200 in 109ms
+ ✓ Compiled in 290ms (960 modules)
+ GET / 200 in 98ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ ✓ Compiled in 270ms (960 modules)
+ GET / 200 in 93ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 281ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 2.5s (960 modules)
+ GET / 200 in 140ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 144ms
+ ✓ Compiled in 1191ms (960 modules)
+ GET / 200 in 109ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 111ms
+ ✓ Compiled in 386ms (960 modules)
+ GET / 200 in 66ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ ✓ Compiled in 287ms (960 modules)
+ GET / 200 in 86ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 314ms (960 modules)
+ GET / 200 in 92ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 304ms (960 modules)
+ GET / 200 in 93ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 288ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ GET / 200 in 98ms
+ ✓ Compiled in 284ms (960 modules)
+ GET / 200 in 59ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 297ms (960 modules)
+ GET / 200 in 94ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 290ms (960 modules)
+ GET / 200 in 94ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 292ms (960 modules)
+ GET / 200 in 70ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 114ms
+ ✓ Compiled in 273ms (960 modules)
+ GET / 200 in 91ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 94ms
+ ✓ Compiled in 303ms (960 modules)
+ GET / 200 in 61ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ ✓ Compiled in 298ms (960 modules)
+ GET / 200 in 95ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 297ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 289ms (960 modules)
+ GET / 200 in 97ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ ✓ Compiled in 273ms (960 modules)
+ GET / 200 in 81ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 289ms (960 modules)
+ GET / 200 in 89ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 268ms (960 modules)
+ GET / 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 290ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 433ms
+ GET / 200 in 580ms
+ ✓ Compiled in 385ms (960 modules)
+ GET / 200 in 82ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 345ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ ✓ Compiled in 315ms (960 modules)
+ GET / 200 in 94ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 297ms (960 modules)
+ GET / 200 in 95ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 295ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 293ms (960 modules)
+ GET / 200 in 83ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 280ms (960 modules)
+ GET / 200 in 97ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ ✓ Compiled in 266ms (960 modules)
+ GET / 200 in 94ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 285ms (960 modules)
+ GET / 200 in 91ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 94ms
+ ✓ Compiled in 282ms (960 modules)
+ GET / 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 95ms
+ ✓ Compiled in 291ms (960 modules)
+ GET / 200 in 88ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 292ms (960 modules)
+ GET / 200 in 98ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 100ms
+ ✓ Compiled in 272ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 276ms (960 modules)
+ GET / 200 in 81ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 302ms (960 modules)
+ GET / 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 266ms (960 modules)
+ GET / 200 in 88ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 92ms
+ ✓ Compiled in 284ms (960 modules)
+ GET / 200 in 89ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 279ms (960 modules)
+ GET / 200 in 88ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 294ms (960 modules)
+ GET / 200 in 578ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 579ms
+ ✓ Compiled in 378ms (960 modules)
+ GET / 200 in 86ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 320ms (960 modules)
+ GET / 200 in 104ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 105ms
+ ✓ Compiled in 291ms (960 modules)
+ GET / 200 in 58ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 292ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 287ms (960 modules)
+ GET / 200 in 100ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 103ms
+ ✓ Compiled in 276ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ ✓ Compiled in 318ms (960 modules)
+ GET / 200 in 105ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 107ms
+ ✓ Compiled in 317ms (960 modules)
+ GET / 200 in 101ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 103ms
+ ✓ Compiled in 314ms (960 modules)
+ GET / 200 in 64ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 103ms
+ ✓ Compiled in 305ms (960 modules)
+ GET / 200 in 100ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ ✓ Compiled in 304ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ GET / 200 in 104ms
+ ✓ Compiled in 310ms (960 modules)
+ GET / 200 in 102ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 107ms
+ ✓ Compiled in 315ms (960 modules)
+ GET / 200 in 113ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 117ms
+ ✓ Compiled in 276ms (960 modules)
+ GET / 200 in 80ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 81ms
+ ✓ Compiled in 295ms (960 modules)
+ GET / 200 in 64ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 291ms (960 modules)
+ GET / 200 in 100ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ ✓ Compiled in 264ms (960 modules)
+ GET / 200 in 83ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 281ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ ✓ Compiled in 280ms (960 modules)
+ GET / 200 in 100ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ ✓ Compiled in 299ms (960 modules)
+ GET / 200 in 86ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 299ms (960 modules)
+ GET / 200 in 91ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 312ms (960 modules)
+ GET / 200 in 81ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 308ms (960 modules)
+ GET / 200 in 92ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ ✓ Compiled in 323ms (960 modules)
+ GET / 200 in 93ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 298ms (960 modules)
+ GET / 200 in 107ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 112ms
+ ✓ Compiled in 301ms (960 modules)
+ GET / 200 in 99ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ ✓ Compiled in 289ms (960 modules)
+ GET / 200 in 65ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 107ms
+ ✓ Compiled in 293ms (960 modules)
+ GET / 200 in 95ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 282ms (960 modules)
+ GET / 200 in 97ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 100ms
+ ✓ Compiled in 272ms (960 modules)
+ GET / 200 in 81ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 322ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 293ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 88ms
+ GET / 200 in 91ms
+ ✓ Compiled in 279ms (960 modules)
+ GET / 200 in 80ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 278ms (960 modules)
+ GET / 200 in 80ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 95ms
+ ✓ Compiled in 265ms (960 modules)
+ GET / 200 in 95ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ ✓ Compiled in 394ms (960 modules)
+ GET / 200 in 97ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 99ms
+ ✓ Compiled in 320ms (960 modules)
+ GET / 200 in 79ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 84ms
+ ✓ Compiled in 339ms (960 modules)
+ GET / 200 in 68ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 103ms
+ ✓ Compiled in 286ms (960 modules)
+ GET / 200 in 61ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 295ms (960 modules)
+ GET / 200 in 100ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ ✓ Compiled in 280ms (960 modules)
+ GET / 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 289ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 280ms (960 modules)
+ GET / 200 in 60ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 104ms
+ ✓ Compiled in 279ms (960 modules)
+ GET / 200 in 101ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 103ms
+ ✓ Compiled in 271ms (960 modules)
+ GET / 200 in 93ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 305ms (960 modules)
+ GET / 200 in 102ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 105ms
+ ✓ Compiled in 270ms (960 modules)
+ GET / 200 in 52ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 276ms (960 modules)
+ GET / 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 290ms (960 modules)
+ GET / 200 in 94ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 271ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 287ms (960 modules)
+ GET / 200 in 93ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 261ms (960 modules)
+ GET / 200 in 50ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 85ms
+ ✓ Compiled in 288ms (960 modules)
+ GET / 200 in 92ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 94ms
+ ✓ Compiled in 291ms (960 modules)
+ GET / 200 in 99ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ ✓ Compiled in 306ms (960 modules)
+ GET / 200 in 82ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 288ms (960 modules)
+ GET / 200 in 92ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 282ms (960 modules)
+ GET / 200 in 84ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 271ms (960 modules)
+ GET / 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 95ms
+ ✓ Compiled in 283ms (960 modules)
+ GET / 200 in 88ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 283ms (960 modules)
+ GET / 200 in 107ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 111ms
+ ✓ Compiled in 267ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ ✓ Compiled in 267ms (960 modules)
+ GET / 200 in 94ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 286ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ GET / 200 in 107ms
+ ✓ Compiled in 318ms (960 modules)
+ GET / 200 in 92ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 310ms (960 modules)
+ GET / 200 in 94ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 95ms
+ ✓ Compiled in 276ms (960 modules)
+ GET / 200 in 78ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 83ms
+ ✓ Compiled in 278ms (960 modules)
+ GET / 200 in 90ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ ✓ Compiled in 303ms (960 modules)
+ GET / 200 in 62ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ ✓ Compiled in 281ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ GET / 200 in 89ms
+ ✓ Compiled in 291ms (960 modules)
+ GET / 200 in 66ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ ✓ Compiled in 402ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 300ms (960 modules)
+ GET / 200 in 82ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 86ms
+ ✓ Compiled in 286ms (960 modules)
+ GET / 200 in 59ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 93ms
+ ✓ Compiled in 281ms (960 modules)
+ GET / 200 in 62ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 94ms
+ ✓ Compiled in 288ms (960 modules)
+ GET / 200 in 95ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 99ms
+ ✓ Compiled in 276ms (960 modules)
+ GET / 200 in 89ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ ✓ Compiled in 289ms (960 modules)
+ GET / 200 in 83ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 315ms (960 modules)
+ GET / 200 in 91ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 292ms (960 modules)
+ GET / 200 in 86ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 303ms (960 modules)
+ GET / 200 in 99ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 107ms
+ ✓ Compiled in 288ms (960 modules)
+ GET / 200 in 52ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 280ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 277ms (960 modules)
+ GET / 200 in 92ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 96ms
+ ✓ Compiled in 296ms (960 modules)
+ GET / 200 in 98ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 100ms
+ ✓ Compiled in 301ms (960 modules)
+ GET / 200 in 88ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 294ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 89ms
+ ✓ Compiled in 312ms (960 modules)
+ GET / 200 in 65ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 105ms
+ ✓ Compiled in 292ms (960 modules)
+ GET / 200 in 67ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 107ms
+ ✓ Compiled in 298ms (960 modules)
+ GET / 200 in 95ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 285ms (960 modules)
+ GET / 200 in 96ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 99ms
+ ✓ Compiled in 289ms (960 modules)
+ GET / 200 in 97ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 101ms
+ ✓ Compiled in 278ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 88ms
+ ✓ Compiled in 299ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 102ms
+ GET / 200 in 105ms
+ ✓ Compiled in 282ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ GET / 200 in 95ms
+ ✓ Compiled in 283ms (960 modules)
+ GET / 200 in 111ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 118ms
+ ✓ Compiled in 295ms (960 modules)
+ GET / 200 in 63ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 104ms
+ ✓ Compiled in 296ms (960 modules)
+ GET / 200 in 65ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 290ms (960 modules)
+ GET / 200 in 68ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 111ms
+ ✓ Compiled in 265ms (960 modules)
+ GET / 200 in 86ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ ✓ Compiled in 266ms (960 modules)
+ GET / 200 in 79ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 87ms
+ ✓ Compiled in 283ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 88ms
+ ✓ Compiled in 282ms (960 modules)
+ GET / 200 in 87ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ ✓ Compiled in 281ms (960 modules)
+ GET / 200 in 93ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 280ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 111ms
+ GET / 200 in 116ms
+ ✓ Compiled in 285ms (960 modules)
+ GET / 200 in 91ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 417ms (960 modules)
+ GET / 200 in 62ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 337ms (960 modules)
+ GET / 200 in 92ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 97ms
+ ✓ Compiled in 311ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 90ms
+ GET / 200 in 91ms
+ ✓ Compiled in 307ms (960 modules)
+ GET / 200 in 85ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 88ms
+ ✓ Compiled in 288ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ GET / 200 in 94ms
+ ✓ Compiled in 284ms (960 modules)
+ GET / 200 in 101ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 106ms
+ ✓ Compiled in 286ms (960 modules)
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 107ms
+ GET / 200 in 110ms
+ ✓ Compiled in 290ms (960 modules)
+ GET / 200 in 93ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 98ms
+ ✓ Compiled in 307ms (960 modules)
+ GET / 200 in 100ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 100ms
+ ✓ Compiled in 323ms (960 modules)
+ GET / 200 in 100ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 105ms
+ ✓ Compiled in 319ms (960 modules)
+ GET / 200 in 46ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 91ms
+ ✓ Compiled in 241ms (960 modules)
+ GET / 200 in 204ms
+ ✓ Compiled in 220ms (960 modules)
+ GET / 200 in 161ms
+ ✓ Compiled in 236ms (960 modules)
+ GET / 200 in 276ms
+ ✓ Compiled in 288ms (960 modules)
+ GET / 200 in 271ms
+ ✓ Compiled in 286ms (960 modules)
+ GET / 200 in 227ms
+ ✓ Compiled in 242ms (960 modules)
+ GET / 200 in 257ms
+ ✓ Compiled in 274ms (960 modules)
+ GET / 200 in 251ms
+ ✓ Compiled in 267ms (960 modules)
+ GET / 200 in 267ms
+ ✓ Compiled in 284ms (960 modules)
+ GET / 200 in 282ms
+ ✓ Compiled in 298ms (960 modules)
+ GET / 200 in 274ms
+ ✓ Compiled in 290ms (960 modules)
+ GET / 200 in 273ms
+ ✓ Compiled in 287ms (960 modules)
+ GET / 200 in 247ms
+ ✓ Compiled in 260ms (960 modules)
+ GET / 200 in 245ms
+ ✓ Compiled in 257ms (960 modules)
+ GET / 200 in 232ms
+ ✓ Compiled in 246ms (960 modules)
+ GET / 200 in 221ms
+ ✓ Compiled in 239ms (960 modules)
+ GET / 200 in 224ms
+ ✓ Compiled in 235ms (960 modules)
+ GET / 200 in 221ms
+ ✓ Compiled in 239ms (960 modules)
+ GET / 200 in 233ms
+ ✓ Compiled in 245ms (960 modules)
+ GET / 200 in 238ms
+ ✓ Compiled in 251ms (960 modules)
+ GET / 200 in 260ms
+ ✓ Compiled in 275ms (960 modules)
+ GET / 200 in 257ms
+ ✓ Compiled in 269ms (960 modules)
+ GET / 200 in 233ms
+ ✓ Compiled in 247ms (960 modules)
+ GET / 200 in 231ms
+ ✓ Compiled in 245ms (960 modules)
+ GET / 200 in 250ms
+ ✓ Compiled in 268ms (960 modules)
+ GET / 200 in 929ms
+ ✓ Compiled in 945ms (960 modules)
+ GET / 200 in 265ms
+ ✓ Compiled in 279ms (960 modules)
+ GET / 200 in 250ms
+ ✓ Compiled in 263ms (960 modules)
+ GET / 200 in 231ms
+ ✓ Compiled in 242ms (960 modules)
+ GET / 200 in 220ms
+ ✓ Compiled in 231ms (960 modules)
+ GET / 200 in 231ms
+ ✓ Compiled in 243ms (960 modules)
+ GET / 200 in 243ms
+ ✓ Compiled in 262ms (960 modules)
+ GET / 200 in 243ms
+ ✓ Compiled in 256ms (960 modules)
+ GET / 200 in 224ms
+ ✓ Compiled in 242ms (960 modules)
+ GET / 200 in 229ms
+ ✓ Compiled in 242ms (960 modules)
+ GET / 200 in 242ms
+ ✓ Compiled in 256ms (960 modules)
+ GET / 200 in 263ms
+ ✓ Compiled in 277ms (960 modules)
+ GET / 200 in 235ms
+ ✓ Compiled in 253ms (960 modules)
+ GET / 200 in 262ms
+ ✓ Compiled in 283ms (960 modules)
+ GET / 200 in 241ms
+ ✓ Compiled in 254ms (960 modules)
+ GET / 200 in 223ms
+ ✓ Compiled in 244ms (960 modules)
+ GET / 200 in 237ms
+ ✓ Compiled in 254ms (960 modules)
+ GET / 200 in 233ms
+ ✓ Compiled in 244ms (960 modules)
+ GET / 200 in 222ms
+ ✓ Compiled in 232ms (960 modules)
+ GET / 200 in 211ms
+ ✓ Compiled in 228ms (960 modules)
+ GET / 200 in 219ms
+ ✓ Compiled in 233ms (960 modules)
+ GET / 200 in 222ms
+ ✓ Compiled in 238ms (960 modules)
+ GET / 200 in 229ms
+ ✓ Compiled in 239ms (960 modules)
+ GET / 200 in 254ms
+ ✓ Compiled in 270ms (960 modules)
+ GET / 200 in 259ms
+ ✓ Compiled in 274ms (960 modules)
+ GET / 200 in 239ms
+ ✓ Compiled in 256ms (960 modules)
+ GET / 200 in 237ms
+ ✓ Compiled in 249ms (960 modules)
+ GET / 200 in 259ms
+ ✓ Compiled in 272ms (960 modules)
+ GET / 200 in 178ms
+ ✓ Compiled in 252ms (960 modules)
+ GET / 200 in 250ms
+ ✓ Compiled in 265ms (960 modules)
+ GET / 200 in 256ms
+ ✓ Compiled in 270ms (960 modules)
+ GET / 200 in 222ms
+ ✓ Compiled in 237ms (960 modules)
+ GET / 200 in 235ms
+ ✓ Compiled in 257ms (960 modules)
+ GET / 200 in 232ms
+ ✓ Compiled in 255ms (960 modules)
+ GET / 200 in 218ms
+ ✓ Compiled in 241ms (960 modules)
+ GET / 200 in 240ms
+ ✓ Compiled in 256ms (960 modules)
+ GET / 200 in 252ms
+ ✓ Compiled in 270ms (960 modules)
+ GET / 200 in 777ms
+ ✓ Compiled in 797ms (960 modules)
+ GET / 200 in 273ms
+ ✓ Compiled in 287ms (960 modules)
+ GET / 200 in 243ms
+ ✓ Compiled in 266ms (960 modules)
+ GET / 200 in 235ms
+ ✓ Compiled in 257ms (960 modules)
+ GET / 200 in 229ms
+ ✓ Compiled in 247ms (960 modules)
+ GET / 200 in 240ms
+ ✓ Compiled in 256ms (960 modules)
+ GET / 200 in 240ms
+ ✓ Compiled in 261ms (960 modules)
+ GET / 200 in 319ms
+ ✓ Compiled in 340ms (960 modules)
+ GET / 200 in 361ms
+ ✓ Compiled in 389ms (960 modules)
+ GET / 200 in 334ms
+ ✓ Compiled in 359ms (960 modules)
+ GET / 200 in 325ms
+ ✓ Compiled in 350ms (960 modules)
+ GET / 200 in 289ms
+ ✓ Compiled in 314ms (960 modules)
+ GET / 200 in 335ms
+ ✓ Compiled in 363ms (960 modules)
+ GET / 200 in 316ms
+ ✓ Compiled in 340ms (960 modules)
+ GET / 200 in 313ms
+ ✓ Compiled in 335ms (960 modules)
+ GET / 200 in 349ms
+ ✓ Compiled in 375ms (960 modules)
+ GET / 200 in 323ms
+ ✓ Compiled in 350ms (960 modules)
+ GET / 200 in 327ms
+ ✓ Compiled in 354ms (960 modules)
+ GET / 200 in 330ms
+ ✓ Compiled in 355ms (960 modules)
+ GET / 200 in 317ms
+ ✓ Compiled in 340ms (960 modules)
+ GET / 200 in 306ms
+ ✓ Compiled in 331ms (960 modules)
+ GET / 200 in 304ms
+ ✓ Compiled in 327ms (960 modules)
+ GET / 200 in 321ms
+ ✓ Compiled in 347ms (960 modules)
+ GET / 200 in 305ms
+ ✓ Compiled in 328ms (960 modules)
+ GET / 200 in 304ms
+ ✓ Compiled in 329ms (960 modules)
+ GET / 200 in 362ms
+ ✓ Compiled in 386ms (960 modules)
+ GET / 200 in 301ms
+ ✓ Compiled in 327ms (960 modules)
+ GET / 200 in 248ms
+ ✓ Compiled in 269ms (960 modules)
+ GET / 200 in 220ms
+ ✓ Compiled in 238ms (960 modules)
+ GET / 200 in 246ms
+ ✓ Compiled in 272ms (960 modules)
+ GET / 200 in 247ms
+ ✓ Compiled in 271ms (960 modules)
+ GET / 200 in 242ms
+ ✓ Compiled in 262ms (960 modules)
+ GET / 200 in 242ms
+ ✓ Compiled in 258ms (960 modules)
+ GET / 200 in 211ms
+ ✓ Compiled in 229ms (960 modules)
+ ✓ Compiled in 256ms (960 modules)
+ GET / 200 in 253ms
+ GET / 200 in 188ms
+ GET / 200 in 293ms
+ ✓ Compiled in 318ms (960 modules)
+ GET / 200 in 266ms
+ GET / 200 in 305ms
+ ✓ Compiled in 340ms (960 modules)
+ GET / 200 in 836ms
+ GET / 200 in 849ms
+ ✓ Compiled in 865ms (960 modules)
+ GET / 200 in 320ms
+ GET / 200 in 223ms
+ GET / 200 in 286ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 3.3s (2163 modules)
+ GET / 200 in 1965ms
+ GET / 200 in 120ms
+ GET / 200 in 57ms
+ GET / 500 in 3402ms
+ GET / 200 in 27ms
+ GET / 200 in 28ms
+ GET / 200 in 34ms
+ GET / 200 in 32ms
+ GET / 200 in 32ms
+ GET / 200 in 34ms
+ GET / 200 in 40ms
+ GET / 200 in 32ms
+ GET / 200 in 29ms
+ GET / 200 in 27ms
+ GET / 200 in 35ms
+ GET / 200 in 27ms
+ GET / 200 in 29ms
+ GET / 200 in 26ms
+ GET / 200 in 37ms
+ GET / 200 in 33ms
+ GET / 200 in 38ms
+ GET / 200 in 32ms
+ GET / 200 in 33ms
+ GET / 200 in 44ms
+ GET / 200 in 40ms
+ GET / 200 in 42ms
+ GET / 200 in 42ms
+ GET / 200 in 42ms
+ GET / 200 in 38ms
+ GET / 200 in 34ms
+ GET / 200 in 32ms
+ GET / 200 in 43ms
+ GET / 200 in 32ms
+ GET / 200 in 30ms
+ GET / 200 in 32ms
+ GET / 200 in 38ms
+ GET / 200 in 28ms
+ GET / 200 in 24ms
+ GET / 200 in 27ms
+ GET / 200 in 199ms
+ ✓ Compiled in 295ms (961 modules)
+ GET / 200 in 180ms
+ ✓ Compiled in 272ms (961 modules)
+ GET / 200 in 240ms
+ ✓ Compiled in 254ms (961 modules)
+ GET / 200 in 235ms
+ ✓ Compiled in 254ms (961 modules)
+ GET / 200 in 259ms
+ ✓ Compiled in 275ms (961 modules)
+ GET / 200 in 173ms
+ ✓ Compiled in 248ms (961 modules)
+ GET / 200 in 167ms
+ ✓ Compiled in 237ms (961 modules)
+ GET / 200 in 239ms
+ ✓ Compiled in 256ms (961 modules)
+ GET / 200 in 238ms
+ ✓ Compiled in 252ms (961 modules)
+ GET / 200 in 241ms
+ ✓ Compiled in 261ms (961 modules)
+ GET / 200 in 180ms
+ GET / 200 in 258ms
+ ✓ Compiled in 274ms (961 modules)
+ GET / 200 in 187ms
+ GET / 200 in 224ms
+ ○ Compiling /api/case-images ...
+ ✓ Compiled /api/case-images in 3.4s (2169 modules)
+ GET / 200 in 3322ms
+ GET / 500 in 3582ms
+ GET / 200 in 276ms
+ ✓ Compiled in 335ms (961 modules)
+ GET /api/case-images 200 in 3004ms
+ GET / 200 in 146ms
+ GET / 200 in 238ms
+ ✓ Compiled in 266ms (961 modules)
+ GET / 200 in 222ms
+ ✓ Compiled in 311ms (961 modules)
+ GET / 200 in 139ms
+ GET / 200 in 252ms
+ ✓ Compiled in 284ms (961 modules)
+ GET / 200 in 217ms
+ ✓ Compiled in 266ms (961 modules)
+ GET / 200 in 126ms
+ ✓ Compiled in 259ms (961 modules)
+ GET / 200 in 110ms
+ GET / 200 in 233ms
+ ✓ Compiled in 263ms (961 modules)
+ GET / 200 in 221ms
+ ○ Compiling /api/notion-image ...
+ ✓ Compiled /api/notion-image in 1234ms (2171 modules)
+ GET / 500 in 1352ms
+ ✓ Compiled in 345ms (961 modules)
+ GET / 200 in 175ms
+ ✓ Compiled in 320ms (961 modules)
+ GET / 200 in 225ms
+ GET / 200 in 222ms
+ ✓ Compiled in 247ms (961 modules)
+ GET / 200 in 239ms
+ ✓ Compiled in 296ms (961 modules)
+ GET / 200 in 175ms
+ ✓ Compiled in 314ms (961 modules)
+ GET / 200 in 258ms
+ GET / 200 in 200ms
+ ✓ Compiled in 293ms (961 modules)
+ GET / 200 in 282ms
+ ✓ Compiled in 300ms (961 modules)
+ GET / 200 in 239ms
+ GET / 200 in 237ms
+ ✓ Compiled in 260ms (961 modules)
+ GET / 200 in 199ms
+ ✓ Compiled in 273ms (961 modules)
+ GET / 200 in 167ms
+ GET /api/notion-image?blockId=3603e8e3-610f-8031-9695-df3ef949d3f7 200 in 3653ms
+ ✓ Compiled in 309ms (961 modules)
+ GET / 200 in 251ms
+ GET / 200 in 242ms
+ ✓ Compiled in 264ms (961 modules)
+ GET / 200 in 210ms
+ ✓ Compiled in 274ms (961 modules)
+ GET / 200 in 171ms
+ ✓ Compiled in 875ms (2171 modules)
+ ✓ Compiled in 205ms (961 modules)
+ GET / 500 in 1080ms
+ GET / 200 in 262ms
+ GET /api/notion-image?blockId=3603e8e3-610f-803f-be7f-e4859febfdef 200 in 6412ms
+ ○ Compiling /projects/xreal/gesture-interaction ...
+ GET /api/notion-image?blockId=36c3e8e3-610f-80d9-8c24-cfecbb44217e 200 in 2883ms
+ ✓ Compiled /projects/xreal/gesture-interaction in 3s (2179 modules)
+ GET /projects/xreal/gesture-interaction 200 in 3019ms
+ GET /projects/xreal/gesture-interaction 200 in 101ms
+ GET /projects/xreal/gesture-interaction 200 in 78ms
+ GET /projects/xreal/gesture-interaction 200 in 76ms
+ GET /projects/xreal/gesture-interaction 200 in 66ms
+ GET /projects/xreal/gesture-interaction 200 in 65ms
+ GET /projects/xreal/gesture-interaction 200 in 70ms
+ GET /projects/xreal/gesture-interaction 200 in 69ms
+ GET /projects/xreal/gesture-interaction 200 in 89ms
+ GET /projects/xreal/gesture-interaction 200 in 86ms
+ GET /projects/xreal/gesture-interaction 200 in 81ms
+ GET /projects/xreal/gesture-interaction 200 in 82ms
+ GET /projects/xreal/gesture-interaction 200 in 81ms
+ GET /projects/xreal/gesture-interaction 200 in 67ms
+ GET /projects/xreal/gesture-interaction 200 in 676ms
+ GET /projects/xreal/gesture-interaction 200 in 345ms
+ GET /projects/xreal/gesture-interaction 200 in 707ms
+ GET /projects/xreal/gesture-interaction 200 in 217ms
+ ✓ Compiled in 980ms (962 modules)
+ ✓ Compiled in 282ms (962 modules)
+ ✓ Compiled in 222ms (962 modules)
+ ✓ Compiled in 210ms (962 modules)
+ ✓ Compiled in 207ms (962 modules)
+ ✓ Compiled in 214ms (962 modules)
+ ✓ Compiled in 230ms (962 modules)
+ ✓ Compiled in 225ms (962 modules)
+ ✓ Compiled in 218ms (962 modules)
+ ✓ Compiled in 202ms (962 modules)
+ ✓ Compiled in 239ms (962 modules)
+ ✓ Compiled in 370ms (962 modules)
+ ✓ Compiled in 396ms (962 modules)
+ ✓ Compiled in 387ms (962 modules)
+ GET /api/notion-image?blockId=3963e8e3-610f-802e-a3f7-cb2e55252ae1 200 in 14789ms
+ ✓ Compiled in 392ms (962 modules)
+ ✓ Compiled in 341ms (962 modules)
+ GET /api/notion-image?blockId=36c3e8e3-610f-80d7-a495-d3597c09c421 200 in 9121ms
+ ✓ Compiled in 429ms (962 modules)
+ GET /api/notion-image?blockId=36c3e8e3-610f-80bc-bf04-dec02ead6d89 200 in 9481ms
+ ✓ Compiled in 358ms (962 modules)
+ GET /api/notion-image?blockId=36c3e8e3-610f-808c-ab30-cceea549f701 200 in 1645ms
+ ✓ Compiled in 379ms (962 modules)
+ GET /api/notion-image?blockId=36c3e8e3-610f-8082-9121-e6eb28d2c6a4 200 in 1162ms
+ ✓ Compiled in 415ms (962 modules)
+ ✓ Compiled in 391ms (962 modules)
+ GET /api/notion-image?blockId=3793e8e3-610f-80bd-ab1d-dc66541afd57 200 in 1097ms
+ GET /api/notion-image?blockId=37b3e8e3-610f-801f-9dc8-f13507070746 200 in 937ms
+ ✓ Compiled in 432ms (962 modules)
+ ✓ Compiled in 349ms (962 modules)
+ GET /api/notion-image?blockId=3603e8e3-610f-80e8-bc27-f03221ab4d2d 200 in 891ms
+ ✓ Compiled in 382ms (962 modules)
+ ✓ Compiled in 387ms (962 modules)
+ ✓ Compiled in 322ms (962 modules)
+ ✓ Compiled in 305ms (962 modules)
+ GET /api/notion-image?blockId=36c3e8e3-610f-804c-a640-c60881d36adc 200 in 2032ms
+ ✓ Compiled in 416ms (962 modules)
+ GET /api/notion-image?blockId=3793e8e3-610f-8043-9eb9-c6a8b1d5f7c8 200 in 4238ms
+ ✓ Compiled in 384ms (962 modules)
+ ✓ Compiled in 393ms (962 modules)
+ GET /api/notion-image?blockId=3793e8e3-610f-80e2-97b2-cf6f9ac07e99 200 in 1467ms
+ ✓ Compiled in 1244ms (962 modules)
+ GET /api/notion-image?blockId=3793e8e3-610f-8048-9bb4-e745707bdc6c 200 in 2027ms
+ ✓ Compiled in 378ms (962 modules)
+ ✓ Compiled in 333ms (962 modules)
+ ✓ Compiled in 364ms (962 modules)
+ ✓ Compiled in 376ms (962 modules)
+ GET /api/notion-image?blockId=3793e8e3-610f-8056-9b0d-f34a431b5354 200 in 5008ms
+ ✓ Compiled in 346ms (962 modules)
+ ✓ Compiled in 324ms (962 modules)
+ ✓ Compiled in 336ms (962 modules)
+ ✓ Compiled in 330ms (962 modules)
+ ✓ Compiled in 333ms (962 modules)
+ ✓ Compiled in 351ms (962 modules)
+ ✓ Compiled in 343ms (962 modules)
+ GET /api/notion-image?blockId=39a3e8e3-610f-801c-93ae-ecb1014a266f 200 in 2724ms
+ ✓ Compiled in 351ms (962 modules)
+ GET /api/notion-image?blockId=39a3e8e3-610f-8044-8ad3-e616ac8f0d17 200 in 5023ms
+ ✓ Compiled in 410ms (962 modules)
+ ✓ Compiled in 332ms (962 modules)
+ ✓ Compiled in 336ms (962 modules)
+ ✓ Compiled in 320ms (962 modules)
+ GET /api/notion-image?blockId=39a3e8e3-610f-8061-9cee-d906375a70e9 200 in 1191ms
+ ✓ Compiled in 345ms (962 modules)
+ GET /api/notion-image?blockId=39a3e8e3-610f-80e0-8109-d1421604fb22 200 in 5897ms
+ GET /api/notion-image?blockId=39a3e8e3-610f-8047-804d-cc0a37c7634e 200 in 2026ms
+ ✓ Compiled in 409ms (962 modules)
+ ✓ Compiled in 401ms (962 modules)
+ ✓ Compiled in 326ms (962 modules)
+ GET /api/notion-image?blockId=3743e8e3-610f-80e6-8060-c5dbad3599fb 200 in 2298ms
+ GET /api/notion-image?blockId=37b3e8e3-610f-80e1-b08e-d8c315c74c48 200 in 1768ms
+ ✓ Compiled in 380ms (962 modules)
+ ✓ Compiled in 310ms (962 modules)
+ ✓ Compiled in 310ms (962 modules)
+ GET /api/notion-image?blockId=3793e8e3-610f-80bb-838e-ccbac9d54e28 200 in 2924ms
+ ✓ Compiled in 365ms (962 modules)
+ GET /api/notion-image?blockId=3793e8e3-610f-8066-ab81-f51da444a318 200 in 1268ms
+ GET /api/notion-image?blockId=39a3e8e3-610f-808c-b98a-e36273230ad4 200 in 1427ms
+ ✓ Compiled in 416ms (962 modules)
+ ✓ Compiled in 336ms (962 modules)
+ ✓ Compiled in 366ms (962 modules)
+ GET /api/notion-image?blockId=39a3e8e3-610f-8032-a853-d6421a7476b1 200 in 1481ms
+ ✓ Compiled in 347ms (962 modules)
+ ✓ Compiled in 1234ms (962 modules)
+ ✓ Compiled in 374ms (962 modules)
+ ✓ Compiled in 334ms (962 modules)
+ GET /api/notion-image?blockId=3983e8e3-610f-808e-8745-e923a4a02d0a 200 in 3673ms
+ ✓ Compiled in 349ms (962 modules)
+ ✓ Compiled in 381ms (962 modules)
+ ✓ Compiled in 335ms (962 modules)
+ ✓ Compiled in 307ms (962 modules)
+ GET /api/notion-image?blockId=37c3e8e3-610f-8094-9f84-f1a6aadf2ddb 200 in 4917ms
+ ✓ Compiled in 347ms (962 modules)
+ ✓ Compiled in 351ms (962 modules)
+ ✓ Compiled in 332ms (962 modules)
+ ✓ Compiled in 313ms (962 modules)
+ ✓ Compiled in 373ms (962 modules)
+ ✓ Compiled in 347ms (962 modules)
+ GET /api/notion-image?blockId=3803e8e3-610f-80e9-a1a9-f577b8071c28 200 in 3525ms
+ ✓ Compiled in 350ms (962 modules)
+ ✓ Compiled in 356ms (962 modules)
+ ✓ Compiled in 364ms (962 modules)
+ GET /api/notion-image?blockId=3983e8e3-610f-80e1-b14e-c2690257c4cd 200 in 1082ms
+ ✓ Compiled in 357ms (962 modules)
+ ✓ Compiled in 330ms (962 modules)
+ GET /api/notion-image?blockId=3803e8e3-610f-8009-83a8-cdf4a987c714 200 in 7634ms
+ ✓ Compiled in 364ms (962 modules)
+ GET /api/notion-image?blockId=3983e8e3-610f-8093-af61-cfa95e5fcea6 200 in 1742ms
+ ✓ Compiled in 1260ms (962 modules)
+ ✓ Compiled in 343ms (962 modules)
+ ✓ Compiled in 356ms (962 modules)
+ ✓ Compiled in 373ms (962 modules)
+ ✓ Compiled in 287ms (962 modules)
+ GET /api/notion-image?blockId=3823e8e3-610f-808b-b1b8-c8aac8d5136b 200 in 6643ms
+ GET /api/notion-image?blockId=3823e8e3-610f-806a-826e-e4b3cdd4fca3 200 in 2839ms
+ ✓ Compiled in 807ms (2179 modules)
+ GET /api/notion-image?blockId=3813e8e3-610f-80e6-965a-d0eafdc0deb3 500 in 928ms
+ ✓ Compiled in 225ms (962 modules)
+ GET /api/notion-image?blockId=3973e8e3-610f-8074-86e5-f720c12f29ab 200 in 1490ms
+ ✓ Compiled in 536ms (2165 modules)
+ GET /api/notion-image?blockId=3983e8e3-610f-8018-af69-d48905198a6c 500 in 654ms
+ GET /projects/xreal/gesture-interaction 200 in 90ms
+ GET /projects/xreal/gesture-interaction 200 in 430ms
+ GET /api/notion-image?blockId=3923e8e3-610f-8000-a2f3-d21a402c0592 200 in 711ms
+ GET /api/notion-image?blockId=3973e8e3-610f-80fc-a346-fe3f4b5c6edb 200 in 4530ms
+ GET /api/notion-image?blockId=3813e8e3-610f-80c2-b182-cf07936e00ec 200 in 1821ms
+ ✓ Compiled in 510ms (962 modules)
+ GET /projects/xreal/gesture-interaction 200 in 845ms
+ ✓ Compiled in 210ms (962 modules)
+ ✓ Compiled in 200ms (962 modules)
+ ✓ Compiled in 215ms (962 modules)
+ ✓ Compiled in 229ms (962 modules)
+ ✓ Compiled in 238ms (962 modules)
+ ✓ Compiled in 231ms (962 modules)
+ ✓ Compiled in 218ms (962 modules)
+ ✓ Compiled in 235ms (962 modules)
+ ✓ Compiled in 225ms (962 modules)
+ ✓ Compiled in 220ms (962 modules)
+ ✓ Compiled in 221ms (962 modules)
+ ✓ Compiled in 228ms (962 modules)
+ ✓ Compiled in 229ms (962 modules)
+ ✓ Compiled in 244ms (962 modules)
+ ✓ Compiled in 221ms (962 modules)
+ ✓ Compiled in 208ms (962 modules)
+ ✓ Compiled in 216ms (962 modules)
+ ✓ Compiled in 240ms (962 modules)
+ ✓ Compiled in 985ms (962 modules)
+ ✓ Compiled in 245ms (962 modules)
+ ✓ Compiled in 241ms (962 modules)
+ ✓ Compiled in 214ms (962 modules)
+ ✓ Compiled in 206ms (962 modules)
+ ✓ Compiled in 222ms (962 modules)
+ ✓ Compiled in 240ms (962 modules)
+ ✓ Compiled in 228ms (962 modules)
+ ✓ Compiled in 229ms (962 modules)
+ ✓ Compiled in 221ms (962 modules)
+ ✓ Compiled in 220ms (962 modules)
+ ✓ Compiled in 216ms (962 modules)
+ GET / 200 in 296ms
+ ✓ Compiled in 339ms (962 modules)
+ ✓ Compiled in 228ms (962 modules)
+ ✓ Compiled in 210ms (962 modules)
+ ✓ Compiled in 287ms (962 modules)
+ ✓ Compiled in 337ms (962 modules)
+ ✓ Compiled in 319ms (962 modules)
+ ✓ Compiled in 332ms (962 modules)
+ ✓ Compiled in 367ms (962 modules)
+ ✓ Compiled in 364ms (962 modules)
+ ✓ Compiled in 375ms (962 modules)
+ ✓ Compiled in 344ms (962 modules)
+ ✓ Compiled in 336ms (962 modules)
+ ✓ Compiled in 327ms (962 modules)
+ ✓ Compiled in 366ms (962 modules)
+ ✓ Compiled in 336ms (962 modules)
+ ✓ Compiled in 359ms (962 modules)
+ ✓ Compiled in 321ms (962 modules)
+ ✓ Compiled in 331ms (962 modules)
+ ✓ Compiled in 355ms (962 modules)
+ ✓ Compiled in 337ms (962 modules)
+ ✓ Compiled in 318ms (962 modules)
+ ✓ Compiled in 339ms (962 modules)
+ ✓ Compiled in 1185ms (962 modules)
+ ✓ Compiled in 399ms (962 modules)
+ ✓ Compiled in 363ms (962 modules)
+ ✓ Compiled in 346ms (962 modules)
+ ✓ Compiled in 322ms (962 modules)
+ ✓ Compiled in 327ms (962 modules)
+ ✓ Compiled in 311ms (962 modules)
+ ✓ Compiled in 359ms (962 modules)
+ ✓ Compiled in 333ms (962 modules)
+ ✓ Compiled in 341ms (962 modules)
+ ✓ Compiled in 305ms (962 modules)
+ ✓ Compiled in 344ms (962 modules)
+ ✓ Compiled in 321ms (962 modules)
+ ✓ Compiled in 345ms (962 modules)
+ ✓ Compiled in 335ms (962 modules)
+ ✓ Compiled in 334ms (962 modules)
+ ✓ Compiled in 362ms (962 modules)
+ ✓ Compiled in 327ms (962 modules)
+ ✓ Compiled in 353ms (962 modules)
+ ✓ Compiled in 305ms (962 modules)
+ ✓ Compiled in 349ms (962 modules)
+ ✓ Compiled in 361ms (962 modules)
+ ✓ Compiled in 335ms (962 modules)
+ ✓ Compiled in 333ms (962 modules)
+ ✓ Compiled in 349ms (962 modules)
+ ✓ Compiled in 317ms (962 modules)
+ ✓ Compiled in 308ms (962 modules)
+ ✓ Compiled in 327ms (962 modules)
+ ✓ Compiled in 346ms (962 modules)
+ ✓ Compiled in 345ms (962 modules)
+ ✓ Compiled in 330ms (962 modules)
+ ✓ Compiled in 353ms (962 modules)
+ ✓ Compiled in 353ms (962 modules)
+ ✓ Compiled in 1053ms (962 modules)
+ ✓ Compiled in 387ms (962 modules)
+ ✓ Compiled in 342ms (962 modules)
+ ✓ Compiled in 346ms (962 modules)
+ ✓ Compiled in 325ms (962 modules)
+ ✓ Compiled in 322ms (962 modules)
+ ✓ Compiled in 355ms (962 modules)
+ ✓ Compiled in 324ms (962 modules)
+ ✓ Compiled in 298ms (962 modules)
+ ✓ Compiled in 344ms (962 modules)
+ ✓ Compiled in 306ms (962 modules)
+ ✓ Compiled in 342ms (962 modules)
+ ✓ Compiled in 312ms (962 modules)
+ ✓ Compiled in 326ms (962 modules)
+ ✓ Compiled in 1805ms (962 modules)
+ ✓ Compiled in 441ms (962 modules)
+ ✓ Compiled in 364ms (962 modules)
+ ✓ Compiled in 321ms (962 modules)
+ ✓ Compiled in 345ms (962 modules)
+ ✓ Compiled in 350ms (962 modules)
+ ✓ Compiled in 322ms (962 modules)
+ ✓ Compiled in 329ms (962 modules)
+ ✓ Compiled in 315ms (962 modules)
+ ✓ Compiled in 339ms (962 modules)
+ ✓ Compiled in 333ms (962 modules)
+ ✓ Compiled in 313ms (962 modules)
+ ✓ Compiled in 303ms (962 modules)
+ ✓ Compiled in 326ms (962 modules)
+ ✓ Compiled in 1832ms (962 modules)
+ ✓ Compiled in 1242ms (961 modules)
+ ✓ Compiled in 386ms (961 modules)
+ ✓ Compiled in 374ms (961 modules)
+ ✓ Compiled in 363ms (961 modules)
+ ✓ Compiled in 286ms (961 modules)
+ ✓ Compiled in 320ms (961 modules)
+ ✓ Compiled in 311ms (961 modules)
+ ✓ Compiled in 307ms (961 modules)
+ ✓ Compiled in 317ms (961 modules)
+ ✓ Compiled in 325ms (961 modules)
+ ✓ Compiled in 310ms (961 modules)
+ ✓ Compiled in 293ms (961 modules)
+ ✓ Compiled in 322ms (961 modules)
+ ✓ Compiled in 311ms (961 modules)
+ ✓ Compiled in 303ms (961 modules)
+ ✓ Compiled in 313ms (961 modules)
+ ✓ Compiled in 278ms (961 modules)
+ ✓ Compiled in 284ms (961 modules)
+ ✓ Compiled in 303ms (961 modules)
+ ✓ Compiled in 307ms (961 modules)
+ ✓ Compiled in 301ms (961 modules)
+ ✓ Compiled in 313ms (961 modules)
+ ✓ Compiled in 1635ms (961 modules)
+ ✓ Compiled in 438ms (961 modules)
+ ✓ Compiled in 342ms (961 modules)
+ ✓ Compiled in 330ms (961 modules)
+ ✓ Compiled in 329ms (961 modules)
+ ✓ Compiled in 343ms (961 modules)
+ ✓ Compiled in 327ms (961 modules)
+ ✓ Compiled in 370ms (961 modules)
+ ✓ Compiled in 1761ms (961 modules)
+ GET / 200 in 108ms
+ GET /api/case-images 200 in 65ms
+ GET /api/notion-image?blockId=3813e8e3-610f-80e6-965a-d0eafdc0deb3 200 in 2882ms
+ GET /api/notion-image?blockId=3813e8e3-610f-80c2-b182-cf07936e00ec 200 in 3099ms
+ GET /api/notion-image?blockId=3973e8e3-610f-80fc-a346-fe3f4b5c6edb 200 in 3601ms
+ GET /api/notion-image?blockId=3983e8e3-610f-8018-af69-d48905198a6c 200 in 1281ms
+ GET /api/notion-image?blockId=3923e8e3-610f-80f3-a80d-eb843ae1767b 200 in 3114ms
+ GET /projects/xreal/gesture-interaction/quick-menu 200 in 54ms
+ GET /api/notion-image?blockId=3923e8e3-610f-8060-8139-e72f0afa275b 200 in 2929ms
+ GET /api/notion-image?blockId=3923e8e3-610f-8000-a2f3-d21a402c0592 200 in 5579ms
+ GET /api/notion-image?blockId=3923e8e3-610f-803c-a49e-d09bd6dfc44b 200 in 2588ms
+ GET /api/notion-image?blockId=3923e8e3-610f-8015-8397-f16faa93ada2 200 in 1166ms
+ GET /api/notion-image?blockId=3923e8e3-610f-80e3-9040-dd2ba71b0c1e 200 in 662ms
+ GET /api/notion-image?blockId=3923e8e3-610f-8098-b4f6-d7450fa07f5e 200 in 3952ms
+ GET /api/notion-image?blockId=3913e8e3-610f-8066-9fe8-cad52916adfb 200 in 1516ms
+ GET /api/notion-image?blockId=3943e8e3-610f-803a-a957-d793929b1d24 200 in 3838ms
+ GET /api/notion-image?blockId=3903e8e3-610f-806c-8b3a-eea635861600 200 in 5661ms
+ GET /api/notion-image?blockId=3913e8e3-610f-80f4-87c6-f885677b4493 200 in 6328ms
+ GET /api/notion-image?blockId=3923e8e3-610f-805a-aa0a-def8744c704c 200 in 13231ms
+ GET /api/notion-image?blockId=3913e8e3-610f-80ff-9caa-c2bd864a3a37 200 in 5728ms
+ GET /api/notion-image?blockId=3913e8e3-610f-80ee-bda6-e4901e1e80da 200 in 7024ms
+ GET /api/notion-image?blockId=3913e8e3-610f-8014-bb35-f7b0f1d1a313 200 in 3963ms
+ GET /api/notion-image?blockId=3943e8e3-610f-8030-8584-ef19f654f81b 200 in 3125ms
+ GET /api/notion-image?blockId=3943e8e3-610f-8067-b86c-cf927f39ac60 200 in 6481ms
+ GET /api/notion-image?blockId=3983e8e3-610f-805a-972b-f1c042e820d2 200 in 5017ms
+ GET /api/notion-image?blockId=3943e8e3-610f-809f-a6f4-c203167f4869 200 in 15636ms
+ GET /api/notion-image?blockId=3943e8e3-610f-8007-bcd9-f5c725213bb4 200 in 4016ms
+ GET /api/notion-image?blockId=3943e8e3-610f-80cc-8616-f01d0170fe2b 200 in 1513ms
+ GET /api/notion-image?blockId=3943e8e3-610f-807e-b5cd-d3ab4c624299 200 in 8042ms
+ GET /api/notion-image?blockId=3943e8e3-610f-804a-823f-de1ec481d8ed 200 in 3059ms
+ GET /api/notion-image?blockId=3943e8e3-610f-80d0-b1bf-e2b058ba9392 200 in 2938ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-802a-aa3b-f9e5149cc4c1 200 in 655ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-804c-80e3-f393168d1af7 200 in 677ms
+ GET /api/notion-image?blockId=3943e8e3-610f-80f6-bd7a-f049d37f9578 200 in 7444ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-802f-bfa3-eec7edbe1de4 200 in 4277ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80d2-8f44-f0fe91d3c9f1 200 in 2889ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-802c-b813-e38048144119 200 in 1628ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-8016-be38-daf868f64712 200 in 2644ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-80c0-ab2e-d06737eb8515 200 in 4981ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-8040-ad2d-e1684cf3e1ed 200 in 915ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-80ef-9bb1-eef18312c6a2 200 in 2700ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-80d2-964c-d31e5180adf3 200 in 3703ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-80e6-85cc-f7575f5ded8e 200 in 6573ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-8065-b816-ed6065aefde7 200 in 13359ms
+ GET /api/notion-image?blockId=3b33e8e3-610f-801f-854c-d1e900fa1b74 200 in 11022ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-8041-be81-eb63f5c0c390 200 in 1344ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-804b-b84e-cc55934e0fe1 200 in 2380ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-80d7-80bf-ccd30f31ceca 200 in 2340ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-804a-b659-fa67c6ef10af 200 in 857ms
+ GET /api/notion-image?blockId=3b13e8e3-610f-800c-b1e8-fda63cea311a 200 in 1954ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8078-9864-c91e59e8ca02 200 in 965ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-807d-9b8f-f8eddb1ed60d 200 in 957ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8060-a774-de8e95079adb 200 in 781ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80d7-8578-eb5cf1e43c35 200 in 797ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-80ec-949b-df9028cf472f 200 in 1935ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8097-9cf9-ec384f33ecbc 200 in 5101ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-805f-938c-f2df2f801ab8 200 in 5074ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-8018-8f5f-dd647796189f 200 in 1987ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-8004-a550-fb2f45cf23f3 200 in 11895ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-80e9-b2e0-d029b50df6ca 200 in 9144ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-803c-a6d2-fdfacd62ad2d 200 in 19430ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8037-9bda-f40e2aa50456 200 in 1657ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-800f-a727-c63af13072ba 200 in 699ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8031-8268-d152cfa86e02 200 in 919ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-8088-953a-e3fac4c9b3b8 200 in 1221ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-807b-b301-c329fd67efac 200 in 11835ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-8030-8f9a-fda7e1766d7d 200 in 918ms
+ GET /api/notion-image?blockId=3b53e8e3-610f-8061-831e-dbd5a69413e7 200 in 1623ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80ec-bb1a-e423d5395c26 200 in 2482ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8010-bf2a-cef826c98d2a 200 in 3144ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80d1-b435-d687acca3a9f 200 in 2422ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8020-8e97-cc514fc7ca9b 200 in 2215ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80b4-83e3-e31bedfd19e0 200 in 9692ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-803b-953d-fd41a1644d15 200 in 10756ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-8045-b4f3-f794c02e698c 200 in 7320ms
+ GET /api/notion-image?blockId=3b23e8e3-610f-80cb-a0fb-e68910c3ddc4 200 in 3131ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-80cd-b239-de127fdd459c 200 in 1727ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-8022-9557-c3564970d1c1 200 in 4033ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-80c8-a6a2-cc3946b2ff9f 200 in 5640ms
+ GET /api/notion-image?blockId=3b83e8e3-610f-804a-90b8-dadba6539109 200 in 2114ms
+ ✓ Compiled in 918ms (961 modules)
+ ✓ Compiled in 245ms (961 modules)
+ ✓ Compiled in 385ms (961 modules)
+ ✓ Compiled in 364ms (961 modules)
+ ✓ Compiled in 312ms (961 modules)
+ ✓ Compiled in 305ms (961 modules)
+ ✓ Compiled in 309ms (961 modules)
+ ✓ Compiled in 336ms (961 modules)
+ ✓ Compiled in 316ms (961 modules)
+ ✓ Compiled in 1691ms (961 modules)
+ ✓ Compiled in 1374ms (961 modules)
+ ✓ Compiled in 402ms (961 modules)
+ ✓ Compiled in 304ms (961 modules)
+ ✓ Compiled in 283ms (961 modules)
+ ✓ Compiled in 318ms (961 modules)
+ ✓ Compiled in 1698ms (961 modules)
+ ✓ Compiled in 1278ms (961 modules)
+ ✓ Compiled in 382ms (961 modules)
+ ✓ Compiled in 309ms (961 modules)

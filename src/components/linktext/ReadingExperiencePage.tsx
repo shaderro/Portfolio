@@ -40,7 +40,7 @@ function Frame({
   const { src, w, h } = ASSETS[name];
   return (
     <div className={cn("w-full min-w-0", className)}>
-      <img
+      <img data-case-image-state="pending"
         src={src}
         alt={alt}
         width={w}

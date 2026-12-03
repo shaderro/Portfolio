@@ -148,7 +148,7 @@ function MotionAsset({
 }) {
   const { src, w, h } = ASSETS[name];
   return (
-    <img
+    <img data-case-image-state="pending"
       src={src}
       alt=""
       width={w}

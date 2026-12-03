@@ -38,7 +38,7 @@ export function MobileModularExpressionPage() {
 
         <div className="flex w-full flex-col gap-20">
           <div className="flex w-full items-start">
-            <img
+            <img data-case-image-state="pending"
               src="/images/linktext/mobile/expression/hero-comparison.png"
               alt="Web composite vocabulary detail on a laptop, compared with the modular mobile word-detail screen"
               width={1071}

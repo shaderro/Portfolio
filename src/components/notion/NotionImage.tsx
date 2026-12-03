@@ -34,17 +34,18 @@ export function NotionImage({
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
+      data-case-image-state="pending"
       src={src}
       alt={alt ?? ""}
       className={className}
       style={style}
-      {...(typeof width === "number" ? { width } : {})}
-      {...(typeof height === "number" ? { height } : {})}
+      width={width}
+      height={height}
       loading="lazy"
       decoding="async"
       onError={(event) => {
         event.preventDefault?.();
-        event.currentTarget.style.visibility = "hidden";
+        event.currentTarget.dataset.caseImageState = "error";
         onError?.(event);
       }}
       {...rest}

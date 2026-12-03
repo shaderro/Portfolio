@@ -44,7 +44,7 @@ export function MobileCaseOpeningPage() {
             <p className="text-sm font-extrabold uppercase text-[var(--lt-ink)]">
               Opening / Overview
             </p>
-            <img
+            <img data-case-image-state="pending"
               src={ASSETS.chapterRule.src}
               alt=""
               width={ASSETS.chapterRule.w}

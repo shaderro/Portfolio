@@ -1,5 +1,18 @@
 import type { NotionTocItem } from "@/types/notion-toc";
 
+export const linktextOverviewToc: NotionTocItem[] = [
+  { id: "linktext-overview", text: "Overview", indentLevel: 0 },
+  { id: "linktext-problem", text: "Problem Definition", indentLevel: 0 },
+  { id: "linktext-ux", text: "UIUX", indentLevel: 0 },
+  { id: "linktext-journey", text: "User Journey", indentLevel: 1 },
+  { id: "linktext-layers", text: "Three Layers of Information", indentLevel: 1 },
+  { id: "linktext-cases", text: "UI/UX Case Studies", indentLevel: 1 },
+  { id: "linktext-ai", text: "AI-Driven Knowledge System", indentLevel: 0 },
+  { id: "linktext-workflow", text: "Assistant Workflow", indentLevel: 1 },
+  { id: "linktext-structure", text: "From Language to Structure", indentLevel: 1 },
+  { id: "linktext-canonical", text: "Canonical Key", indentLevel: 1 },
+];
+
 export const designSystemToc: NotionTocItem[] = [
   { id: "opening", text: "Opening", indentLevel: 0 },
   { id: "starting-point", text: "The Starting Point", indentLevel: 0 },

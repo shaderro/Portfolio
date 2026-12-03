@@ -39,7 +39,7 @@ function ArticleHeader() {
     <>
       <div className="flex w-full items-center justify-between">
         <div className="flex items-center gap-[5px] px-1.5 py-1">
-          <img
+          <img data-case-image-state="pending"
             src="/images/linktext/motion/icon-back.svg"
             alt=""
             width={14}
@@ -91,7 +91,7 @@ function Whisper({
             }
       }
     >
-      <img
+      <img data-case-image-state="pending"
         src="/images/linktext/motion/whisper-dot.svg"
         alt=""
         width={4}
@@ -155,7 +155,7 @@ export function GrammarFocusMotion() {
                     }
               }
             >
-              <img
+              <img data-case-image-state="pending"
                 src="/images/linktext/motion/sentence-underline.svg"
                 alt=""
                 width={600}
@@ -178,7 +178,7 @@ export function GrammarFocusMotion() {
                     }
               }
             >
-              <img
+              <img data-case-image-state="pending"
                 src="/images/linktext/motion/note-icon.svg"
                 alt=""
                 width={6}
@@ -298,7 +298,7 @@ export function VocabFocusMotion() {
                             }
                       }
                     >
-                      <img
+                      <img data-case-image-state="pending"
                         src="/images/linktext/motion/note-icon.svg"
                         alt=""
                         width={6}
